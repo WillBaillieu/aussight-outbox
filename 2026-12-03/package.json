@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-03",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "finance-markets",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "Australia's economy grew just 0.3% in the September quarter (1.9% over the year), below all four big banks' forecasts; business investment is up 14.2% on data centres, but imported equipment dragged on growth, as the Opposition blames government spending and the RBA meets on Tuesday",
+    "score": 8,
+    "why": "ABS National Accounts published 11:30am AEDT Wed 2 Dec 2026 (about 19 hours before this run, 6:49am AEDT Thu 3 Dec). Australian relevance 10, debate 8 (government spending vs inflation, RBA decision 8 Dec), measurable 9, timeliness 7 (inside 24h, not inside 12h). Fresher candidates were weaker or repeats: Nvidia's Huang grilled by Congress (Nvidia covered 18 and 24 Nov), Warren Buffett's death (no Australian angle), Santos up ~12% on a MidOcean 13.05% stake disclosure (deal speculation, single-day move)."
+  },
+  "discussion_question": "With growth at 0.3%, should Canberra cut its own spending to help bring inflation down?",
+  "x": {
+    "post": "JUST IN: Australia's economy grew just 0.3% in the September quarter, below all four big banks' forecasts, as imported data-centre gear dragged on growth. With growth at 0.3%, should Canberra cut its own spending to help bring inflation down? #AusSight #ausbiz",
+    "poll_question": "With growth at 0.3%, should Canberra cut its own spending to help bring inflation down?",
+    "poll_options": [
+      "Yes, cut spending",
+      "No, keep it steady",
+      "Depends what's cut"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.abs.gov.au/media-centre/media-releases/australian-economy-grew-03-september-quarter https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496 https://www.liberal.org.au/2026/12/02/albanese-household-recession-leaves-aussies-poorer  Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "linkedin": {
+    "post": "0.3%. That's how much Australia's economy grew in the September quarter, below forecasts from all four big banks (ABS, 2 Dec).\n\nBusiness investment is up 14.2% in a year, led by data centres, but much of the equipment is imported, and net trade took 0.9 points off growth.\n\nShadow Treasurer Tim Wilson says Labor has lost control of spending. Treasurer Jim Chalmers says the Commonwealth's contribution to demand fell in the quarter. The RBA decides on rates on Tuesday.\n\nWith growth at 0.3%, should Canberra cut its own spending to help bring inflation down?\n\nTell us what you think below.\n\n#AusSight #ausbiz #economy",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "results_followup_template": "Of {total} votes, {pct_yes}% said Canberra should cut its own spending, {pct_no}% said keep it steady and {pct_depends}% said it depends what's cut.",
+  "credits": [
+    "AusSight",
+    "Coverr-Free-Footage / Pixabay",
+    "FlorenceCdeM / Pixabay",
+    "LadislavBur / Pixabay",
+    "No-Name-Is-The-Game / Pixabay",
+    "Parliament of Australia",
+    "Radds / Pixabay",
+    "Squirrel_photos / Pixabay",
+    "artemistudio / Pixabay",
+    "cipnt / Pixabay",
+    "phlyingdoctor / Pixabay",
+    "sangphotography / Pixabay",
+    "No-Name-Is-The-Game / Pixabay (cover still, frame of Pixabay video 319749)"
+  ],
+  "sources": [
+    "https://www.abs.gov.au/media-centre/media-releases/australian-economy-grew-03-september-quarter",
+    "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release",
+    "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496",
+    "https://stockanalysis.com/news/australia-gdp-slows-september-quarter-2026/",
+    "https://www.liberal.org.au/2026/12/02/albanese-household-recession-leaves-aussies-poorer",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5182914"
+  ],
+  "warnings": [
+    "LinkedIn poll skipped (political/sensitive); use comments.",
+    "Tim Wilson's clip is from House Question Time on 26 Nov 2026 (a week before the GDP release); the video and posts attribute it with that date. Jim Chalmers's clip is from his press conference on 2 Dec 2026.",
+    "Big-four bank forecasts (ANZ 0.4%, NAB 0.6%, CBA 0.6%, Westpac 0.8%) are single-source: ABC News business live blog, 2 Dec 2026.",
+    "'Record buying of data processing equipment' is from Reuters reporting (via StockAnalysis, 2 Dec 2026); the ABS confirms imports rose 3.6% and that imported equipment tempered growth.",
+    "The '40-year record high' government spending figure is the Liberal Party's claim (media release, 2 Dec 2026); it is not used in the video.",
+    "No sound effects in the video: the ElevenLabs key does not have Sound Effects switched on (HTTP 401). Narration and music are present."
+  ],
+  "notes": "Cover: out/2026-12-03-gdp-data-centre-imports/cover.png and cover-vertical.png ('The economy slows to a crawl. | Should Canberra spend less?', 0.3% GDP growth, September quarter), still is a frame of Pixabay 319749 (Sydney Harbour). Speaking clips: Tim Wilson (Shadow Treasurer, Question Time 26 Nov 2026) and Jim Chalmers (Treasurer, press conference 2 Dec 2026), both ParlView: the footage line 'Footage: Parliament of Australia (ParlView)' must stay on both posts. No genuine footage inside an Australian data centre was available; network-equipment and building-site B-roll from Pixabay is labelled as file footage. Marked political/sensitive because the question is about federal fiscal policy. Video 52.6s, 2 evidence cards (forecast ledger, imports chain), mood tense.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-03/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-03/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-03/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-03/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-03/video-vertical-1.mp4",
+  "published_at": "2026-12-02T20:43:15.726Z"
+}

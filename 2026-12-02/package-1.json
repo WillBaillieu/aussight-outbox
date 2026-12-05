@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-02",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "politics",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "Five Australian police forces had Oxygen Forensic Detective, data-extraction software US prosecutors allege was secretly Russian-owned and developed; all say they have stopped using it or only tested it",
+    "score": 9,
+    "why": "Published 5:00am AEDT Wed 2 Dec 2026 by ABC Investigations (under 2 hours old at selection; +1 timeliness). Australian relevance 9 (AFP and four state forces), debate 9 (security vetting vs police capability), measurable 8 (five forces, stop dates, US charges). Beat Bunnings' facial-recognition rollout (5:07pm 1 Dec, 8.5) on freshness."
+  },
+  "discussion_question": "Should police be barred from buying surveillance tools if they can't verify who owns the supplier?",
+  "x": {
+    "post": "JUST IN: Five Australian police forces had phone-data software US prosecutors allege was secretly Russian-owned. All say they've stopped or only tested it.\n\nShould police be barred from buying surveillance tools if they can't verify who owns the supplier?\n\n#AusSight #auspol",
+    "poll_question": "Should police be barred from buying surveillance tools if they can't verify who owns the supplier?",
+    "poll_options": [
+      "Yes, vet every owner",
+      "No, it limits capability",
+      "Depends on the tool"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.abc.net.au/news/2026-12-02/oxygen-forensics-software-used-by-australian-police-russia-links/107430300 https://therecord.media/russia-forensics-technology-doj https://cyberscoop.com/oxygen-forensics-ceo-arrested-russian-ownership-fraud/  Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "linkedin": {
+    "post": "Five Australian police forces held licences for Oxygen Forensic Detective, a tool that pulls data from phones and computers. US prosecutors allege it was secretly owned by five Russians and developed in Russia; its US chief executive and Russian technology chief were charged in September.\n\nThe AFP, Queensland, Victoria and WA police say they have stopped using it; SA Police says it was only tested. Prosecutors do not allege malicious code. Digital rights group Access Now wants national security reviews.\n\nShould police be barred from buying surveillance tools if they can't verify who owns the supplier?\n\nTell us what you think below.\n\n#AusSight #auspol #cybersecurity",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "results_followup_template": "On whether police should be barred from buying surveillance tools when they can't verify the supplier's owners, {yes}% said yes, vet every owner, {no}% said no, it limits capability, and {depends}% said it depends on the tool ({votes} votes on X).",
+  "credits": [
+    "Parliament of Australia (ParlView): Hamish Hansford, Senate Estimates, 27 Oct 2026",
+    "Coverr-Free-Footage / Pixabay",
+    "elchao / Pixabay (also the cover still)",
+    "Sapphoto / Pixabay",
+    "Photoman61 / Pixabay",
+    "Solarselle77 / Pixabay",
+    "HolgersFotografie / Pixabay",
+    "voltamax / Pixabay",
+    "Squirrel_photos / Pixabay",
+    "conte_public / Pixabay",
+    "Music: composed for this video (ElevenLabs Music)"
+  ],
+  "sources": [
+    "https://www.abc.net.au/news/2026-12-02/oxygen-forensics-software-used-by-australian-police-russia-links/107430300",
+    "https://therecord.media/russia-forensics-technology-doj",
+    "https://cyberscoop.com/oxygen-forensics-ceo-arrested-russian-ownership-fraud/",
+    "https://www.homeaffairs.gov.au/about-us/who-we-are/our-senior-staff/hamish-hansford",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5056366"
+  ],
+  "warnings": [
+    "LinkedIn poll skipped (political/sensitive); use comments.",
+    "Single source: each police force's use and stop dates (AFP stopped Sept 2026; Queensland and Victoria March 2026; WA 2024; SA testing only) come from the forces' statements to ABC Investigations (2 Dec 2026); not independently confirmed elsewhere.",
+    "The US charges are allegations in a criminal complaint (conspiracy to commit wire fraud); Lee Reiber and Oleg Davydov have not been convicted. The FSB purchase is as reported by The Record and the ABC. Prosecutors do not allege malicious code or unauthorised access.",
+    "Video is 57.3 seconds, slightly over the 40–55 second target (under the 60-second maximum).",
+    "Only one speaking clip (Hamish Hansford, ParlView); see SPEAKERS in notes.",
+    "No sound effects: the ElevenLabs key lacks the Sound Effects permission (narration and music worked)."
+  ],
+  "notes": "Story picked at 7:00am AEDT from a scan of ABC, ministerial, ASX, AI and estimates sources; Bunnings' national facial-recognition rollout (ABC 5:07pm 1 Dec) was the runner-up. Covers: out/2026-12-02-police-russia-linked-software/cover.png and cover-vertical.png (still: a frame of Pixabay clip 736 by elchao). The speaking clip is Hamish Hansford, Home Affairs Head of National Security, at Senate Estimates on 27 Oct 2026 describing how agencies must evaluate technology risk under the Protective Security Policy Framework; he was answering on whole-of-government technology policy, not about Oxygen Forensics, and the video introduces it that way. Footage line for every post: 'Footage: Parliament of Australia (ParlView)'. SPEAKERS: searched the speaker library, ParlView (titles and Senate Estimates captions for 25 Feb 2025, 26 and 27 Oct 2026, including for Oxygen, Kaspersky and the AFP), Commons, NASA, Internet Archive, DFAT and UNifeed for Lee Reiber, Natalia Krapiva (Access Now), Krissy Barrett, Carly Kind and Mike Schneider; no on-the-record clip of anyone named in the story exists in a reusable source, and DVIDS has no API key. A second Estimates clip (a 'Ms Spencer' on supply-chain risk) was left out because her identity could not be verified. Wikimedia Commons was rate-limited all run, so no Australian police photos (AFP sign, Victoria Police patrol car) could be downloaded; generic Pixabay phone, data and building footage was used instead, labelled File footage.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-02/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-02/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-02/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-02/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-02/video-vertical-1.mp4",
+  "published_at": "2026-12-01T20:57:19.055Z"
+}

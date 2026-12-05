@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-01",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "finance-markets",
+  "political_or_sensitive": false,
+  "story": {
+    "headline": "Australian home values fall 1.7% in November and are now 8.5% below their April peak, the biggest housing downturn since the mid-1980s, as five rate rises take the cash rate to 4.85% and sales drop 28%",
+    "score": 9,
+    "why": "Cotality Home Value Index for November 2026, reported by ABC News (posted 12:01am AEDT Tue 1 Dec 2026) and Reuters (dateline Sydney, 1 Dec), about 7 hours before this 6:48am AEDT run. Australian relevance 3/3 (every homeowner, buyer and renter; household wealth), debate 2/2 (RBA hold vs cut a week before its 8 Dec decision; government investor tax changes contested in Parliament), measurable 2/2 (index figures by city), timeliness 2/2 (+1 inside 12 hours). Other candidates checked: Greens backing the EU trade deal (ABC, 1 Dec; scored 7, an ongoing Senate fight with no vote yet), the new $1,500 onshore visa application fee (30 Nov; 7), AEMO reliability warning (1 Dec; 7), RBA's Clare Noone on AI-enabled cyber risk (30 Nov; 6), the OpenAI agent rapid review (released 10 Nov; stale). Mix: last finance video was 26 Nov; since then politics x3 and tech x1."
+  },
+  "discussion_question": "Home values are down 8.5%: should the RBA hold firm on inflation or cut?",
+  "x": {
+    "post": "JUST IN: Australian home values fell 1.7% in November and are now 8.5% below their April peak, the biggest downturn since the mid-1980s, Cotality says.\n\nHome values are down 8.5%: should the RBA hold firm on inflation or cut?\n\n#AusSight #ausbiz",
+    "poll_question": "With home values down 8.5%, the RBA should...",
+    "poll_options": [
+      "Hold firm on inflation",
+      "Cut rates",
+      "Too early to tell"
+    ],
+    "poll_duration_days": 7,
+    "sources_reply": "Sources: https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194 https://wtvbam.com/2026/11/30/australian-housing-market-suffers-its-worst-downturn-in-four-decades/ https://www.cotality.com/au/insights/articles/housing-downturn-broadens-as-brisbane-and-perth-lead-the-decline  Footage: Parliament of Australia (ParlView); Pixabay (FuriousPhoenixAU, JamesBarley1985, TonyDias7, daniloriba, phlyingdoctor, sangphotography, shootnedit)"
+  },
+  "linkedin": {
+    "post": "8.5%. That's how far Australian home values have fallen since their April peak, the biggest downturn in at least 40 years, according to Cotality's index released today.\n\nValues fell 1.7% in November. Brisbane dropped 3%, Perth 2.5%, Sydney 2% and Melbourne 0.9%. Sales over the past three months were 28% lower than a year earlier.\n\nFive rate rises this year have taken the cash rate to 4.85%. The RBA's last decision of 2026 is next Tuesday.\n\nHome values are down 8.5%: should the RBA hold firm on inflation or cut?\n\nTell us what you think below.\n\n#AusSight #Housing #RBA",
+    "poll_question": "With home values down 8.5%, the RBA should...",
+    "poll_options": [
+      "Hold firm on inflation",
+      "Cut rates",
+      "Too early to tell"
+    ],
+    "poll_duration_days": 7,
+    "footage_line": "Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "results_followup_template": "{result_pct}% of you said '{result_option}' when we asked what the RBA should do with home values down 8.5% from their peak. The board announced its decision on Tuesday 8 December.",
+  "credits": [
+    "JamesBarley1985 / Pixabay (https://pixabay.com/videos/id-215303/)",
+    "JamesBarley1985 / Pixabay (https://pixabay.com/videos/id-215266/)",
+    "phlyingdoctor / Pixabay (https://pixabay.com/videos/id-250992/)",
+    "sangphotography / Pixabay (https://pixabay.com/videos/id-214081/)",
+    "daniloriba / Pixabay (https://pixabay.com/videos/id-53141/)",
+    "phlyingdoctor / Pixabay (https://pixabay.com/videos/id-313771/)",
+    "TonyDias7 / Pixabay (https://pixabay.com/videos/id-301909/)",
+    "FuriousPhoenixAU / Pixabay (https://pixabay.com/videos/id-51229/)",
+    "Parliament of Australia (Angus Taylor · Leader of the Opposition, House of Representatives Question Time, 26 Nov 2026, ParlView)",
+    "shootnedit / Pixabay (https://pixabay.com/videos/id-6550/)",
+    "phlyingdoctor / Pixabay (https://pixabay.com/videos/id-250994/)",
+    "Parliament of Australia (Anthony Albanese · Prime Minister, House of Representatives Question Time, 26 Nov 2026, ParlView)",
+    "phlyingdoctor / Pixabay (https://pixabay.com/videos/id-253011/)",
+    "FuriousPhoenixAU / Pixabay (https://pixabay.com/videos/id-51231/)",
+    "Cover still: frame of JamesBarley1985 / Pixabay (https://pixabay.com/videos/id-215303/)"
+  ],
+  "sources": [
+    "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194",
+    "https://wtvbam.com/2026/11/30/australian-housing-market-suffers-its-worst-downturn-in-four-decades/",
+    "https://www.cotality.com/au/insights/articles/housing-downturn-broadens-as-brisbane-and-perth-lead-the-decline",
+    "https://www.rba.gov.au/",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5125918"
+  ],
+  "warnings": [
+    "All housing figures are Cotality Home Value Index results for November 2026 as reported by ABC News and Reuters on 1 Dec 2026; the two reports agree on every figure used (-1.7% in November, 8.5% below the April peak, Brisbane -3%, Perth -2.5%, Sydney -2%, Melbourne -0.9%, sales -28% over three months). Cotality's own release PDF could not be fetched from the cloud run.",
+    "Cotality's October release put the peak in March; the November reporting puts it in April (likely index revisions). The posts and video follow the latest reporting (April).",
+    "'Biggest downturn in at least 40 years / since the mid-1980s' is Cotality's comparison as reported by ABC and Reuters.",
+    "Video runs 58.5 seconds: above the 40-55 second target, within the 60-second maximum.",
+    "No sound effects in this video: the ElevenLabs key does not have Sound Effects permission (HTTP 401). Narration and music are fine.",
+    "Angus Taylor's clip is his Question Time question on the economy overall (inflation, rates, unemployment, real wages), not on housing specifically; the narration introduces it as him keeping score, not as a housing comment."
+  ],
+  "notes": "Cover: cover.png (1080x1350) and cover-vertical.png (1080x1920), headline 'Worst housing slide in 40 years. / Cut rates or hold?', number -8.5% (home values below April peak), still from a Pixabay clip of Brisbane Queenslanders (JamesBarley1985). Speaking clips: Angus Taylor (Leader of the Opposition) and Anthony Albanese ('We make no apologies for saying our priority is home ownership, not housing investment.'), both House of Representatives Question Time, 26 Nov 2026, via ParlView, so the footage line must say 'Footage: Parliament of Australia (ParlView)'. Both clips are now in the speaker library. No video of Cotality's Tim Lawless exists in any allowed source, so his view is paraphrased in narration over city footage (Reuters quote: 'With the rate of decline accelerating, there is little evidence the market is approaching a floor'). The X and LinkedIn polls run 7 days so they close after the RBA's 8 Dec decision. RBA Governor Michele Bullock has a fireside chat at 7:15pm AEDT tonight (1 Dec); if she comments on housing, the bot may want to note it in replies. Music: new tense ambient track. No financial advice: the question is about RBA policy, not buying or selling property.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-01/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-01/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-01/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-01/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-01/video-vertical-1.mp4",
+  "published_at": "2026-11-30T20:52:24.335Z"
+}

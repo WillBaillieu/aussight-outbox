@@ -1,0 +1,139 @@
+1
+00:00:00,100 --> 00:00:01,528
+Australia's second-biggest
+
+2
+00:00:01,528 --> 00:00:03,037
+IVF chain has been
+
+3
+00:00:03,037 --> 00:00:04,192
+breached.
+
+4
+00:00:04,292 --> 00:00:06,173
+Monash IVF froze its
+
+5
+00:00:06,173 --> 00:00:09,116
+shares, citing this.
+
+6
+00:00:09,216 --> 00:00:10,435
+It hasn't said what was
+
+7
+00:00:10,435 --> 00:00:12,185
+accessed.
+
+8
+00:00:12,285 --> 00:00:14,247
+It runs 23 clinics,
+
+9
+00:00:14,247 --> 00:00:15,710
+nearly one in five IVF
+
+10
+00:00:15,710 --> 00:00:17,344
+treatments.
+
+11
+00:00:17,444 --> 00:00:18,942
+It follows two embryo
+
+12
+00:00:18,942 --> 00:00:21,771
+mix-ups last year.
+
+13
+00:00:21,871 --> 00:00:23,415
+Then, in June,
+
+14
+00:00:23,415 --> 00:00:24,588
+the privacy regulator
+
+15
+00:00:24,588 --> 00:00:26,433
+found this.
+
+16
+00:00:26,533 --> 00:00:28,054
+Cyber Security Minister
+
+17
+00:00:28,054 --> 00:00:30,202
+Tony Burke says AI is
+
+18
+00:00:30,202 --> 00:00:31,827
+speeding up attacks.
+
+19
+00:00:32,027 --> 00:00:32,647
+“It used to be the”
+
+20
+00:00:32,647 --> 00:00:33,907
+“case that the timeline”
+
+21
+00:00:33,907 --> 00:00:34,947
+“between finding a”
+
+22
+00:00:34,947 --> 00:00:36,027
+“vulnerability and being”
+
+23
+00:00:36,027 --> 00:00:36,987
+“able to exploit it was”
+
+24
+00:00:36,987 --> 00:00:38,607
+“about two and a half years.”
+
+25
+00:00:38,607 --> 00:00:39,267
+“With artificial”
+
+26
+00:00:39,267 --> 00:00:40,467
+“intelligence, that's now”
+
+27
+00:00:40,467 --> 00:00:42,107
+“down to about 10 hours.”
+
+28
+00:00:42,357 --> 00:00:43,762
+Trading is halted until it
+
+29
+00:00:43,762 --> 00:00:45,782
+explains, or Monday at the
+
+30
+00:00:45,782 --> 00:00:46,998
+latest.
+
+31
+00:00:47,098 --> 00:00:48,433
+Should fertility clinics
+
+32
+00:00:48,433 --> 00:00:50,093
+face tougher privacy rules
+
+33
+00:00:50,093 --> 00:00:51,928
+than other businesses,
+
+34
+00:00:51,928 --> 00:00:52,926
+or are current laws
+
+35
+00:00:52,926 --> 00:00:53,900
+enough?

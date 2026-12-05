@@ -1,0 +1,131 @@
+1
+00:00:00,100 --> 00:00:01,412
+Five Australian police
+
+2
+00:00:01,412 --> 00:00:02,933
+forces had allegedly
+
+3
+00:00:02,933 --> 00:00:04,793
+Russian-owned software.
+
+4
+00:00:04,893 --> 00:00:06,518
+US prosecutors say it was
+
+5
+00:00:06,518 --> 00:00:07,854
+secretly Russian-owned and
+
+6
+00:00:07,854 --> 00:00:09,247
+built, and charged its
+
+7
+00:00:09,247 --> 00:00:10,527
+bosses.
+
+8
+00:00:10,627 --> 00:00:12,334
+Russia's FSB reportedly
+
+9
+00:00:12,334 --> 00:00:13,646
+bought it too,
+
+10
+00:00:13,646 --> 00:00:15,085
+but no malicious code is
+
+11
+00:00:15,085 --> 00:00:16,208
+alleged.
+
+12
+00:00:16,308 --> 00:00:17,318
+The AFP,
+
+13
+00:00:17,318 --> 00:00:18,955
+Queensland, Victoria and
+
+14
+00:00:18,955 --> 00:00:21,091
+WA have stopped;
+
+15
+00:00:21,091 --> 00:00:23,979
+SA only tested it.
+
+16
+00:00:24,079 --> 00:00:26,401
+Home Affairs says federal
+
+17
+00:00:26,401 --> 00:00:27,620
+agencies must vet
+
+18
+00:00:27,620 --> 00:00:29,138
+technology risk.
+
+19
+00:00:29,338 --> 00:00:31,078
+“we've embedded in the”
+
+20
+00:00:31,078 --> 00:00:31,918
+“Protective Security”
+
+21
+00:00:31,918 --> 00:00:33,818
+“Policy Framework,”
+
+22
+00:00:33,818 --> 00:00:35,118
+“the, the policy around”
+
+23
+00:00:35,118 --> 00:00:36,558
+“the deployment of new”
+
+24
+00:00:36,558 --> 00:00:38,378
+“technology, um,”
+
+25
+00:00:38,378 --> 00:00:40,278
+“how agencies must”
+
+26
+00:00:40,278 --> 00:00:42,178
+“evaluate technology risk,”
+
+27
+00:00:42,428 --> 00:00:43,566
+Digital rights group
+
+28
+00:00:43,566 --> 00:00:45,574
+Access Now wants security
+
+29
+00:00:45,574 --> 00:00:47,042
+reviews.
+
+30
+00:00:47,142 --> 00:00:48,373
+Should police be barred
+
+31
+00:00:48,373 --> 00:00:49,441
+from buying surveillance
+
+32
+00:00:49,441 --> 00:00:51,763
+tools if they can't verify
+
+33
+00:00:51,763 --> 00:00:53,526
+who owns the supplier?

@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-05",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "finance-markets",
+  "political_or_sensitive": false,
+  "story": {
+    "headline": "The Federal Court finds Woolworths misled shoppers with 'Prices Dropped' discounts; hours later Woolworths reveals cyber criminals accessed its database of about 14 million customer records",
+    "score": 9,
+    "why": "Australian relevance 10 (Australia's biggest supermarket, ~14 million customer records), debate high (prices vs privacy, trust), measurable (14M records, 15% price rises, 266 products), timeliness high: ACCC release 134/26 and Federal Court ruling Fri 4 Dec 2026 (morning); Woolworths ASX/media release Fri 4 Dec ~3pm AEDT (ABC posted 3:20pm AEDT 4 Dec); about 16 hours old at the 6:48am AEDT scan, freshest qualifying story. Monash IVF breach (yesterday) is a different company; this video leads on the court ruling plus breach."
+  },
+  "discussion_question": "Misleading discounts or a data hack: which hurts your trust in Woolworths more?",
+  "x": {
+    "post": "JUST IN: The Federal Court finds Woolworths misled shoppers with 'Prices Dropped' discounts. Hours later, it says hackers accessed a database of about 14 million customer records.\n\nMisleading discounts or a data hack: which hurts your trust in Woolworths more?\n\n#AusSight #ausbiz",
+    "poll_question": "Misleading discounts or a data hack: which hurts your trust in Woolworths more?",
+    "poll_options": [
+      "The misleading discounts",
+      "The data hack",
+      "Both equally",
+      "Neither"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.accc.gov.au/media-release/woolworths-misled-customers-over-prices-dropped-claims-federal-court-rules https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078 https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098 https://www.sbs.com.au/news/article/woolworths-my-rewards-hack-scam/xk1258mn4  Footage: Parliament of Australia (ParlView); Pixabay; Wikimedia Commons"
+  },
+  "linkedin": {
+    "post": "Two blows in one afternoon for Australia's biggest supermarket.\n\nOn Friday the Federal Court found Woolworths misled shoppers with 'Prices Dropped' promotions, in an ACCC case covering 266 products from 2021 to 2023. Prices were raised at least 15%, then 'dropped' to the same or higher. Penalties will be set later; Woolworths is reviewing the judgment.\n\nHours later, it said cyber criminals accessed a database of about 14 million customer records, including names, birth dates and addresses. It says card details and passwords were not affected, and has apologised.\n\nMisleading discounts or a data hack: which hurts your trust in Woolworths more? Tell us what you think below.\n\n#AusSight #ausbiz #Privacy",
+    "poll_question": "Misleading discounts or a data hack: which hurts your trust in Woolworths more?",
+    "poll_options": [
+      "The misleading discounts",
+      "The data hack",
+      "Both equally",
+      "Neither"
+    ],
+    "poll_duration_days": 3,
+    "footage_line": "Footage: Parliament of Australia (ParlView); Pixabay; Wikimedia Commons"
+  },
+  "results_followup_template": "Asked which hurts their trust in Woolworths more, {result_1}% chose \"{option_1}\", {result_2}% \"{option_2}\", {result_3}% \"{option_3}\" and {result_4}% \"{option_4}\".",
+  "credits": [
+    "Coverr-Free-Footage / Pixabay (https://pixabay.com/videos/id-93/)",
+    "user:Adz / Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Melbourne_Federal_Court.JPG)",
+    "fabriciosena2020 / Pixabay (https://pixabay.com/videos/id-33256/)",
+    "Kmeel_com / Pixabay (https://pixabay.com/videos/id-80344/)",
+    "overjupiter / Pixabay (https://pixabay.com/videos/id-33220/)",
+    "Parliament of Australia (https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/2371988) — Brad Banducci, Woolworths CEO (2024)",
+    "viarami / Pixabay (https://pixabay.com/videos/id-41263/)",
+    "vijayrajesh / Pixabay (https://pixabay.com/videos/id-18672/)",
+    "conte_public / Pixabay (https://pixabay.com/videos/id-204529/)",
+    "RafterJr72 / Pixabay (https://pixabay.com/videos/id-21117/)",
+    "Hassas_Arts / Pixabay (https://pixabay.com/videos/id-59138/)",
+    "Parliament of Australia (https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/2362457) — Allan Fels, Former ACCC chair",
+    "Cover still: frame of Coverr-Free-Footage / Pixabay (https://pixabay.com/videos/id-93/)"
+  ],
+  "sources": [
+    "https://www.accc.gov.au/media-release/woolworths-misled-customers-over-prices-dropped-claims-federal-court-rules",
+    "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+    "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078",
+    "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098",
+    "https://www.sbs.com.au/news/article/woolworths-my-rewards-hack-scam/xk1258mn4",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/2371988",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/2362457"
+  ],
+  "warnings": [
+    "The 14 million figure is the number of records in the breached database (Woolworths, 4 Dec 2026); the number of customers actually affected is still being assessed. Posts and video say 'records', not 'customers affected'.",
+    "Latitude Financial is given as 14.1 million (SBS/AAP); ABC reports 'about 14 million'. Whether Woolworths becomes the largest Australian breach depends on the final affected count.",
+    "Court finding is on 12 agreed sample products in a case covering 266 products; penalties not yet decided. Woolworths says it is reviewing the judgment.",
+    "Speaking clips are archival: Brad Banducci (then Woolworths CEO) and Allan Fels (former ACCC chair) at the Senate supermarket prices inquiry, April 2024, labelled with their dates on screen.",
+    "No sound effects in this render: the ElevenLabs key lacks sound-effects permission (HTTP 401). Narration and music are present."
+  ],
+  "notes": "Cover: cover.png (1080x1350) and cover-vertical.png (1080x1920), headline 'Misled on prices, then hacked. Can Woolworths regain trust?', number 14M (records in the hacked database), still = frame of Pixabay clip 93 (supermarket). Footage: no licensed footage of Amanda Bardwell's 4 Dec press conference exists in allowed sources (broadcaster footage not used; Parliament was not sitting), so her apology appears as a quote card without a photo (Wikimedia Commons searches for photos of Bardwell and Gina Cass-Gottlieb were throttled/returned nothing usable). Searched ParlView (2026 Senate Economics Estimates captions, Senate supermarket prices inquiry 2024), the standing library, Commons. Used ParlView: Brad Banducci (16 Apr 2024) and Allan Fels (15 Apr 2024). Supermarket/cyber B-roll from Pixabay; Federal Court Melbourne photo from Wikimedia Commons (public domain). Share-price moves left out of the video and posts (only an intraday figure was available: down 1.24% to $41.39 at 11:36am, ABC live blog). Video 53.5 s.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-05/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-05/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-05/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-05/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-05/video-vertical-1.mp4",
+  "published_at": "2026-12-04T20:55:38.874Z"
+}

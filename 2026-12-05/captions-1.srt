@@ -1,0 +1,135 @@
+1
+00:00:00,100 --> 00:00:01,389
+A court found Woolworths
+
+2
+00:00:01,389 --> 00:00:04,427
+misled shoppers on Friday.
+
+3
+00:00:04,527 --> 00:00:06,199
+Prices rose at least 15
+
+4
+00:00:06,199 --> 00:00:07,197
+per cent,
+
+5
+00:00:07,197 --> 00:00:08,625
+then dropped to the same
+
+6
+00:00:08,625 --> 00:00:10,109
+or higher.
+
+7
+00:00:10,209 --> 00:00:11,649
+In 2024,
+
+8
+00:00:11,649 --> 00:00:13,274
+then-boss Brad Banducci
+
+9
+00:00:13,274 --> 00:00:14,849
+told senators this.
+
+10
+00:00:15,049 --> 00:00:15,689
+“And we have a key”
+
+11
+00:00:15,689 --> 00:00:16,609
+“role to play in helping”
+
+12
+00:00:16,609 --> 00:00:17,789
+“our customers find ways”
+
+13
+00:00:17,789 --> 00:00:19,549
+“to spend less on their”
+
+14
+00:00:19,549 --> 00:00:20,409
+“groceries.”
+
+15
+00:00:20,759 --> 00:00:21,978
+Hours later,
+
+16
+00:00:21,978 --> 00:00:23,023
+it revealed a cyber
+
+17
+00:00:23,023 --> 00:00:24,669
+attack.
+
+18
+00:00:24,769 --> 00:00:26,034
+Its customer database
+
+19
+00:00:26,034 --> 00:00:27,590
+holds about 14 million
+
+20
+00:00:27,590 --> 00:00:29,514
+records.
+
+21
+00:00:29,614 --> 00:00:30,938
+Chief executive Amanda
+
+22
+00:00:30,938 --> 00:00:34,072
+Bardwell said sorry.
+
+23
+00:00:34,172 --> 00:00:35,612
+Former ACCC chair Allan
+
+24
+00:00:35,612 --> 00:00:37,295
+Fels is wary of loyalty
+
+25
+00:00:37,295 --> 00:00:38,212
+schemes.
+
+26
+00:00:38,402 --> 00:00:39,242
+“Some of the loyalty”
+
+27
+00:00:39,242 --> 00:00:41,202
+“schemes look good when”
+
+28
+00:00:41,202 --> 00:00:42,002
+“you sign up,”
+
+29
+00:00:42,002 --> 00:00:42,942
+“but they're not so good”
+
+30
+00:00:42,942 --> 00:00:44,002
+“in practice.”
+
+31
+00:00:44,162 --> 00:00:45,869
+Misleading discounts or a
+
+32
+00:00:45,869 --> 00:00:47,343
+data hack:
+
+33
+00:00:47,343 --> 00:00:48,493
+which hurts your trust in
+
+34
+00:00:48,493 --> 00:00:49,803
+Woolworths more?

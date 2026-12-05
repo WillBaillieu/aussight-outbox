@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-04",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "finance-markets",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "Monash IVF, Australia's second-largest IVF provider (23 clinics, about 19% of assisted reproduction), halts ASX trading over a 'material unauthorised data access'; it has not said what was accessed or whether patient data was affected",
+    "score": 8,
+    "why": "Trading halt requested 9:51am AEDT Thu 3 Dec, ASX halt 9:59am; ABC/AAP report published 12:51pm AEDT 3 Dec (about 18 hours before this run at 6:48am AEDT 4 Dec). Relevance 3 (sensitive fertility data, about 1 in 18 Australian children born via IVF), debate 2 (sector-specific privacy rules vs existing law; follows OAIC tracking-pixel finding in June 2026 and the 2025 Genea breach), measurable 1.5 (23 clinics, 19% share, 20,010 treatments), timeliness 1.5. Fresher than other candidates: David Jones closure dates (new detail only), recession commentary and data-centre power bills (repeat topics), Buffett's death (no Australian angle)."
+  },
+  "discussion_question": "Should fertility clinics face tougher privacy rules than other businesses, or are current laws enough?",
+  "x": {
+    "post": "JUST IN: Monash IVF, Australia's second-largest IVF provider, halted its shares over \"material unauthorised data access\". It hasn't said what was accessed.\n\nShould fertility clinics face tougher privacy rules than other businesses, or are current laws enough?\n\n#AusSight #ausbiz",
+    "poll_question": "Tougher privacy rules for fertility clinics?",
+    "poll_options": [
+      "Yes, sector rules",
+      "Current laws enough",
+      "Enforce existing laws"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.abc.net.au/news/2026-12-03/monash-ivf-trading-halt-over/107456106 https://www.cyberdaily.au/security/14530-hacked-monash-ivf-halts-trading-after-unauthorised-data-access https://www.tipranks.com/news/company-announcements/monash-ivf-requests-trading-halt-over-unauthorised-data-access https://www.oaic.gov.au/news/media-centre/privacy-commissioner-finds-privacy-breaches-in-third-party-tracking-pixel-investigation  Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "linkedin": {
+    "post": "20,010 IVF treatments last financial year. Now a data breach.\n\nMonash IVF, which runs 23 clinics and about 19% of Australia's assisted reproduction, halted its ASX shares on Thursday over \"material unauthorised data access\". It has not said what was accessed or whether patient records were affected.\n\nIt follows two embryo mix-ups in 2025 and a June finding by the Privacy Commissioner over website tracking pixels. Trading stays halted until an update, or Monday's open at the latest.\n\nShould fertility clinics face tougher privacy rules than other businesses, or are current laws enough? Tell us what you think below.\n\n#AusSight #Privacy #Cybersecurity",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "results_followup_template": "On fertility clinic privacy rules, {result_1}% of voters chose \"{option_1}\", {result_2}% \"{option_2}\" and {result_3}% \"{option_3}\".",
+  "credits": [
+    "Kost9n4 / Pixabay (https://pixabay.com/videos/id-262189/)",
+    "Roque_dg / Pixabay (https://pixabay.com/videos/id-197486/)",
+    "MrWashingt0n / Pixabay (https://pixabay.com/videos/id-338956/)",
+    "TBIT / Pixabay (https://pixabay.com/videos/id-2176/)",
+    "berealistic7 / Pixabay (https://pixabay.com/videos/id-12794/)",
+    "lumosajans / Pixabay (https://pixabay.com/videos/id-76395/)",
+    "Eaktas06 / Pixabay (https://pixabay.com/videos/id-169589/)",
+    "Vimeo-Free-Videos / Pixabay (https://pixabay.com/videos/id-448/)",
+    "Coverr-Free-Footage / Pixabay (https://pixabay.com/videos/id-3188/)",
+    "MrWashingt0n / Pixabay (https://pixabay.com/videos/id-384501/)",
+    "conte_public / Pixabay (https://pixabay.com/videos/id-201748/)",
+    "Parliament of Australia (https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5120655)",
+    "Kost9n4 / Pixabay (https://pixabay.com/videos/id-262188/)",
+    "Kost9n4 / Pixabay (https://pixabay.com/videos/id-262187/)",
+    "Cover still: Kost9n4 / Pixabay (https://pixabay.com/videos/id-262189/)"
+  ],
+  "sources": [
+    "https://www.abc.net.au/news/2026-12-03/monash-ivf-trading-halt-over/107456106",
+    "https://www.cyberdaily.au/security/14530-hacked-monash-ivf-halts-trading-after-unauthorised-data-access",
+    "https://www.tipranks.com/news/company-announcements/monash-ivf-requests-trading-halt-over-unauthorised-data-access",
+    "https://www.oaic.gov.au/news/media-centre/privacy-commissioner-finds-privacy-breaches-in-third-party-tracking-pixel-investigation",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5120655"
+  ],
+  "warnings": [
+    "LinkedIn poll skipped (political/sensitive); use comments.",
+    "Developing story: Monash IVF had not said by 6:48am AEDT 4 Dec what data was accessed or whether patient records were affected; an ASX update could come before or soon after posting. Check for a Monash IVF announcement before publishing and correct the posts if it changes the facts.",
+    "The quoted halt wording ('material unauthorised data access') is taken from the halt request as reported by ABC/AAP, Cyber Daily and TipRanks; the ASX PDF itself could not be fetched.",
+    "Only one speaking clip (Tony Burke); renderer SPEAKER warning explained in notes.",
+    "No sound effects in this render: the ElevenLabs key lacks the Sound Effects permission (HTTP 401)."
+  ],
+  "notes": "Cover: cover.png and cover-vertical.png (headline 'Monash IVF reports a data breach. | Are patient records safe?', number 20,010 IVF treatments 2025-26; still: Pixabay 262189 microscope, Kost9n4). Market/finance story: no prices quoted (shares halted); no advice language. Tony Burke clip is from the PM's 10 Nov 2026 press conference at Parliament House (ParlView 5120655), where he spoke about AI shortening the time to exploit vulnerabilities; the narration frames it as his general view on cyber threats, not a comment on Monash IVF. SPEAKERS: searched footage.cjs speakers for 'Carly Kind' and 'IVF' (library, ParlView, Commons, DVIDS (no key), NASA, Internet Archive, DFAT, UNifeed: nothing relevant); searched ParlView caption text of Senate Estimates (L&CA 26-27 Oct), PJCIS hearings (9, 18, 30 Nov), Mark Butler press conferences (Feb-Nov 2026), Tony Burke press conference (15 May 2026) and the PM's 10 Nov press conference for IVF, fertility, data breach and privacy mentions. No Monash IVF executive, Privacy Commissioner or health minister speaking on this topic was available from a licensed source, so the video has one speaking clip. A second Burke line (limited-use cyber disclosure) was cut to keep the video under 60 seconds. Shown on screen: no Monash IVF staff or patients; lab and pregnancy clips are generic file footage labelled as such. Kept: Tony Burke speaking clip added to the library automatically.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-04/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-04/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-04/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-04/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-04/video-vertical-1.mp4",
+  "published_at": "2026-12-03T20:37:01.925Z"
+}

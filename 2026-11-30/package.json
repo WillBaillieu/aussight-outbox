@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-30",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "tech-ai",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "Northern Territory cattle farmers, Traditional Owners and environment groups are forming alliances against gas-powered AI data centres, including a proposed 2GW Beetaloo Digital centre near Darwin and the 1GW Project Ares in the Barkly, which could draw up to 4 billion litres of groundwater a year",
+    "score": 8,
+    "why": "Guardian Australia report on the NT alliances, dated 30 Nov 2026 (first rewrites of it timestamped 1:12am AEDT 30 Nov, i.e. 14:12 UTC 29 Nov); run at about 6:50am AEDT Mon 30 Nov, so under 12 hours old. Australian relevance 3/3 (land, water, gas and energy in the NT; the national AI build-out), debate 3/3 (investment and jobs v groundwater, gas and native title), measurable 1/2 (2GW, 1GW, 4GL/yr, 15,612 petition signatures), timeliness 2/2 (+1 under 12 hours) = 8. The underlying projects are older (Beetaloo do-not-deal July 2026; Ares referral July, EIS ordered Sept 2026); the new development is the alliances. Chosen for mix after four politics videos in a row. Other candidates: Hassett says the US will tighten chip controls after Nvidia Blackwells reportedly reached China (US-only angle, Nvidia already covered twice this fortnight, 7); Albanese defers AI legislation into 2027 (Fri 27 Nov, stale, 6); OpenAI Medicare-portal review (10 Nov, stale); LA magnitude-5 quake (no Australian angle); Taiwan local elections (limited Australian angle, 6)."
+  },
+  "discussion_question": "Should the NT welcome gas-powered AI data centres for investment, or pause them until water rules are set?",
+  "x": {
+    "post": "JUST IN: NT farmers and Traditional Owners are uniting against gas-powered AI data centres, including a 2GW plan near Darwin.\n\nShould the NT welcome gas-powered AI data centres for investment, or pause them until water rules are set?\n\n#AusSight #AI",
+    "poll_question": "Gas-powered AI data centres in the NT?",
+    "poll_options": [
+      "Welcome the investment",
+      "Pause until rules set",
+      "Renewables only"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb https://www.abc.net.au/news/2026-07-22/beetaloo-digital-energy-ai-hyperscale-data-centre-40-billion/106943690 https://ntepa.nt.gov.au/__data/assets/pdf_file/0003/1622280/notice-of-decision-ep2026-052-project-ares.pdf https://ntepa.nt.gov.au/your-business/public-registers/environmental-impact-assessments-register/assessments-in-progress-register/project-ares https://ntepa.nt.gov.au/__data/assets/pdf_file/0015/1622103/referral-report.pdf https://parliament.nt.gov.au/business/petitions-and-responses/15th-assembly-petitions  Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "linkedin": {
+    "post": "Two gigawatts. What one proposed AI data centre near Darwin would need: more than six times the peak demand of Darwin and Katherine, the ABC reported.\n\nIn the NT, cattle farmers, Traditional Owners and environment groups are forming alliances against gas-powered data centres, the Guardian reports. Project Ares, a 1GW campus in the Barkly, could draw up to 4 billion litres of groundwater a year; the NT EPA is running a full assessment.\n\nEnergy Minister Chris Bowen says data centres can bring new renewable energy into the grid.\n\nShould the NT welcome gas-powered AI data centres for investment, or pause them until water rules are set?\n\nTell us what you think below.\n\n#AusSight #AI",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "results_followup_template": "{result_pct}% of you said '{result_option}' when we asked whether the NT should welcome gas-powered AI data centres or pause them until water rules are set.",
+  "credits": [
+    "Ian5152 / Pixabay (https://pixabay.com/videos/id-318341/) — also the cover still",
+    "Ian5152 / Pixabay (https://pixabay.com/videos/id-317982/)",
+    "Solarselle77 / Pixabay (https://pixabay.com/videos/id-316712/)",
+    "Al3xanderD / Pixabay (https://pixabay.com/videos/id-128312/)",
+    "mariya_m / Pixabay (https://pixabay.com/videos/id-147075/)",
+    "Stdudioray / Pixabay (https://pixabay.com/videos/id-72837/)",
+    "RoyBuri / Pixabay (https://pixabay.com/videos/id-42388/)",
+    "Chris Bowen · Climate Change and Energy Minister: Parliament of Australia (ParlView) (https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5125918)",
+    "Ian5152 / Pixabay (https://pixabay.com/videos/id-317977/)",
+    "Ian5152 / Pixabay (https://pixabay.com/videos/id-275593/)",
+    "Steph Hodgins-May · Greens senator for Victoria: Parliament of Australia (ParlView) (https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5125915)",
+    "DavidClode / Pixabay (https://pixabay.com/videos/id-244008/)"
+  ],
+  "sources": [
+    "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
+    "https://www.abc.net.au/news/2026-07-22/beetaloo-digital-energy-ai-hyperscale-data-centre-40-billion/106943690",
+    "https://ntepa.nt.gov.au/__data/assets/pdf_file/0003/1622280/notice-of-decision-ep2026-052-project-ares.pdf",
+    "https://ntepa.nt.gov.au/your-business/public-registers/environmental-impact-assessments-register/assessments-in-progress-register/project-ares",
+    "https://ntepa.nt.gov.au/__data/assets/pdf_file/0015/1622103/referral-report.pdf",
+    "https://parliament.nt.gov.au/business/petitions-and-responses/15th-assembly-petitions",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5125918",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5125915"
+  ],
+  "warnings": [
+    "LinkedIn poll skipped (political/sensitive); use comments.",
+    "The alliance itself is reported by the Guardian (30 Nov 2026); the Guardian page could not be opened from this run, so it is confirmed only through three rewrites of that report (The Brief, Wisevoter, Oz Arab Media). The video and posts attribute it to reporting and add no detail beyond it.",
+    "'More than six times the peak demand of Darwin and Katherine' (2024-25) is from the ABC, 22 Jul 2026, describing the company's 2GW requirement; single source.",
+    "Beetaloo Digital has a 'do-not-deal' agreement over 185ha at Weddell (ABC, Jul 2026), not a planning approval; some outlets say it was 'approved'. We do not say approved.",
+    "Video is 58.8s, above the 40-50s target but under the 60s maximum (two Parliament clips plus a bridging beat; see notes).",
+    "No sound effects in this video: the ElevenLabs key returned 401 for Sound Effects."
+  ],
+  "notes": "Story chosen for mix: the last four Studio videos were politics. Speaking clips (two, from two people): Chris Bowen, Annual Climate Change Statement, House of Representatives, 26 Nov 2026 ('Data centre construction ... an opportunity for an injection of new renewable energy into our grid'); Senator Steph Hodgins-May (Greens, Vic), Senate debate on the gas reservation bill, 26 Nov 2026 ('... if this gas is simply swallowed up by the AI data centre frenzy?'). Her remark was about the federal gas reservation scheme generally, not the NT projects specifically; the narration sets it up as the Greens asking where reserved gas would go. Both are ParlView, so the footage line must read 'Footage: Parliament of Australia (ParlView)' (included). Speakers searched: NT Chief Minister Lia Finocchiaro (no reusable footage: NT Parliament is not on ParlView), ParlView captions for 'data centres' across the last two sitting weeks, PM's 27 Nov press conference (AI comments, not used). Figures verified against primary documents: NT EPA notice of decision EP2026/052 (6 Jul 2026: 1GW, up to 4 GL/yr groundwater from the Wiso Basin), NT EPA register (assessment by EIS), NT Legislative Assembly petitions 26-28 (850 + 1,108 + 13,654 = 15,612 e-petitioners, tabled 13 Oct 2026; not used in the final cut). B-roll is generic Pixabay outback, solar, wetland and power-station footage, labelled 'File footage'; the power station shown is not a specific NT plant. Covers: cover.png and cover-vertical.png (still: Ian5152 / Pixabay outback aerial). Renderer bug for Lara (not fixed; the renderer was not edited): when a speaking clip is the beat right before the question card, the empty speech-caption quote marks stay on the question card. Worked around by adding a short narrated beat before the question.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-11-30/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-11-30/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-11-30/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-11-30/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-11-30/video-vertical-1.mp4",
+  "published_at": "2026-11-29T21:14:27.166Z"
+}
