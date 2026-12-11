@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-09",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "tech-ai",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "Australia Post says hackers accessed data on about 5 million customers and 335,000 current and former staff, as Woolworths shuts its online shopping and Everyday Rewards after a second cyber incident",
+    "score": 9,
+    "why": "Australia Post disclosure published 7:34pm AEDT Tue 8 Dec (ABC; Australia Post notice dated 8 Dec), about 11 hours old at selection (~7am AEDT Wed 9 Dec). Woolworths' further-incident ASX statement and shutdown reported 3:11pm AEDT Tue 8 Dec (ABC), and services were still offline on Wednesday morning (EFTM ~6:20am AEDT; ABC 4:11am AEDT). Relevance 10 (about 19 million records across two household names), debate 8 (government rules vs company responsibility; Opposition calls for national response), measurable 9 (official counts), timeliness 10 (+1 under 12h). This is a new development since the 5 Dec Woolworths video: a second Woolworths incident, a full online shutdown and a new breach at Australia Post. Alternatives considered: RBA holds at 4.85% (2:30pm AEDT 8 Dec, widely expected; 7), AFP arrests Sydney man accused of gathering information for China's MSS (8 Dec; 8)."
+  },
+  "discussion_question": "Two big hacks in a week: tougher national cyber rules, or is this on the companies?",
+  "x": {
+    "post": "JUST IN: Australia Post says hackers accessed data on about 5 million customers, as Woolworths shuts online shopping after a second cyber incident.\n\nTwo big hacks in a week: tougher national cyber rules, or is this on the companies?\n\n#AusSight #auspol",
+    "poll_question": "After two big hacks in a week, who should lead the fix?",
+    "poll_options": [
+      "Tougher national rules",
+      "Companies fix it",
+      "Both, equally"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284 https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488  Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "linkedin": {
+    "post": "Two household names, one week. Australia Post says hackers accessed data on about five million customers and 335,000 current and former staff. Woolworths, which disclosed a breach of about 14 million customer records on Friday, has shut its online shopping and Everyday Rewards after a further incident. Stores remain open.\n\nCyber Security Minister Tony Burke says Woolworths is working with the Australian Signals Directorate. The Opposition's Andrew Hastie is calling for a national response to AI-led attacks.\n\nTwo big hacks in a week: tougher national cyber rules, or is this on the companies?\n\nTell us what you think below.\n\n#AusSight #CyberSecurity",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "results_followup_template": "On who should lead the fix after the Woolworths and Australia Post hacks, {top_option_pct}% of {total_votes} voters chose \"{top_option}\".",
+  "credits": [
+    "Engin_Akyurt / Pixabay (https://pixabay.com/videos/id-47600/)",
+    "rdgcampos / Pixabay (https://pixabay.com/videos/id-2777/)",
+    "Yasir1120 / Pixabay (https://pixabay.com/videos/id-233382/)",
+    "Amorn_mimi / Pixabay (https://pixabay.com/videos/id-168343/)",
+    "chayka1270 / Pixabay (https://pixabay.com/videos/id-9490/)",
+    "FlorenceCdeM / Pixabay (https://pixabay.com/videos/id-44859/)",
+    "matlevesque / Pixabay (https://pixabay.com/videos/id-8686/)",
+    "Coverr-Free-Footage / Pixabay (https://pixabay.com/videos/id-1028/)",
+    "doktorkleinmusic / Pixabay (https://pixabay.com/videos/id-348042/)",
+    "Parliament of Australia (https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5120655) — Tony Burke · Cyber Security Minister",
+    "Squirrel_photos / Pixabay (https://pixabay.com/videos/id-15525/)",
+    "Parliament of Australia (https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5120655) — Richard Marles · Deputy Prime Minister",
+    "NickyPe / Pixabay (https://pixabay.com/videos/id-223248/)",
+    "AusSight closing sting (own)"
+  ],
+  "sources": [
+    "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284",
+    "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
+    "https://www.nationaltribune.com.au/australia-post-statement-regarding-cyber-security-incident/",
+    "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488",
+    "https://www.abc.net.au/news/2026-12-09/woolworths-outage-wednesday/107477406",
+    "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf",
+    "https://eftm.com/2026/12/woolworths-online-still-down-15-hours-and-counting-as-massive-cyber-attack-lingers-284683",
+    "https://au.finance.yahoo.com/news/woolies-website-app-down-days-040554746.html",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5120655"
+  ],
+  "warnings": [
+    "LinkedIn poll skipped (political/sensitive); use comments.",
+    "Australia Post figures are 'approximately five million customers' and '335,000 current and former team members' from its 8 Dec statement; Woolworths' 'about 14 million' is its own 4 Dec count of customer records in the affected database, not confirmed individuals. The two totals may overlap and are not added together anywhere.",
+    "Woolworths shares fell 2.5% at Tuesday's close (8 Dec, AEDT, per ABC); this is not in the video or posts.",
+    "Both speaking clips are archival: Tony Burke and Richard Marles at a Parliament House press conference on 10 Nov 2026 about AI-driven cyber incidents (labelled on screen with the date). They are not reactions to this week's hacks.",
+    "Andrew Hastie's quote ('we need a national response, or we will face serious damage to our national security and prosperity') is as reported by 7News/Yahoo Finance on 8 Dec; shown as a quote card with no photo.",
+    "Video is 57.5s, above the 40-55s target but under the 60s maximum (two speaking clips total about 14s, question card 8s).",
+    "No sound effects in the video: the ElevenLabs key lacks the Sound Effects permission (HTTP 401)."
+  ],
+  "notes": "Story: Australia Post data breach (access identified Fri 4 Dec, disclosed Tue 8 Dec evening; customer data limited to name, address and email per Australia Post; no banking, card, TFN, passport or licence data) plus Woolworths' second cyber incident (online shopping, Everyday Rewards, BIG W, Milkrun and BWS/Dan Murphy's online disrupted in AU and NZ; stores open; online orders refunded; still offline Wednesday morning). Woolworths was last covered on 5 Dec; this package leads on the new developments. Speakers: no ParlView footage of Amanda Bardwell, Australia Post's leadership, Burke or Hastie on this week's breaches exists yet; I used fresh sections of the 10 Nov 2026 Parliament House press conference (ParlView 5120655): Burke on the Cyber Security Act letting companies share technical details of an attack with government, and Marles saying a federal review found strong cyber protections in place. Burke's 10 Nov clip used on 4 Dec was a different line; this run fetched a separate section (17:33-17:55) so the picture is not a repeat. Hastie has no licensed photo available (Wikimedia Commons throttled this session), so he appears as a quote card. Footage: ParlView (two speaking clips), Pixabay B-roll (supermarket and online-shopping scenes, labelled File footage), library Parliament House clip. Covers: cover.png and cover-vertical.png, still from Pixabay 2777 (rdgcampos). Music: new ElevenLabs track, tense mood. The AFP's arrest of a Sydney man accused of gathering information for China's Ministry of State Security (8 Dec) would make a good on-demand story.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-09/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-09/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-09/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-09/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-09/video-vertical-1.mp4",
+  "published_at": "2026-12-08T20:40:14.404Z"
+}

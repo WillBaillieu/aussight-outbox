@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-06",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "politics",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "An Australian is among eight hostages killed after separatist gunmen stormed Barrick's Reko Diq copper-gold mine camp in Balochistan, Pakistan; all seven attackers were killed after a standoff of about a day",
+    "score": 9,
+    "why": "Australian relevance 9 (an Australian killed, at least two Australians taken hostage, Australians working on overseas mining projects), debate 7 (worker choice and company duty of care vs government travel advice), measurable 8 (8 hostages killed, 7 attackers, 'do not travel' level), timeliness 10+1: hostage-taking first reported by DFAT/ABC 3:37pm AEDT Sat 5 Dec; Pakistan's Foreign Ministry named an Australian among the dead overnight; ABC posted 'Australian killed' 6:16am AEDT Sun 6 Dec, about 40 minutes before the 6:57am AEDT scan. Freshest qualifying story; breaks a run of three finance videos. Other candidates: Virgin Australia cabin-crew stoppages Mon 7 Dec (7), Victoria Treaty repeal plan (no new development today, 6), Nvidia chip-diversion probe (US, covered recently, 6), CBA's Comyn on CGT (5)."
+  },
+  "discussion_question": "When Canberra says do not travel, should companies still be allowed to send Australian workers there?",
+  "x": {
+    "post": "JUST IN: Pakistan says an Australian is among eight hostages killed after gunmen stormed the Reko Diq copper-gold mine camp in Balochistan.\n\nWhen Canberra says do not travel, should companies still be allowed to send Australian workers there?\n\n#AusSight #geopolitics",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "sources_reply": "Sources: https://www.abc.net.au/news/2026-12-06/australian-killed-in-pakistan-mine-terror-attack/107466834 https://www.abc.net.au/news/2026-12-05/at-least-two-australians-among-hostages-taken-at-pakistan-mine/107465848 https://www.al-monitor.com/originals/2026/12/australian-south-african-nationals-among-eight-killed-pakistans-barricks-gold https://www.local10.com/news/world/2026/12/05/pakistan-says-all-attackers-are-dead-in-mining-camp-attack-in-which-8-hostages-died/ https://aapnews.aap.com.au/news/militants-kill-five-at-pakistan-mine-aussie-hostages https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine  Footage: DFAT (CC BY 4.0); Pixabay; Wikimedia Commons"
+  },
+  "linkedin": {
+    "post": "Eight hostages are dead after gunmen stormed a mine camp in Pakistan's Balochistan province. Pakistan's Foreign Ministry says one was Australian.\n\nSeparatist militants took dozens of workers hostage at Barrick's Reko Diq copper-gold project; DFAT says at least two were Australians. All seven attackers were killed after a standoff of about a day. Barrick had already slowed work there this year, citing security.\n\nAustralia's advice for Balochistan is 'Do not travel', and consular help there is extremely limited.\n\nWhen Canberra says do not travel, should companies still be allowed to send Australian workers there? Tell us what you think below.\n\n#AusSight #geopolitics",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: DFAT (CC BY 4.0); Pixabay; Wikimedia Commons"
+  },
+  "results_followup_template": null,
+  "credits": [
+    "Matthias_Groeneveld / Pixabay (https://pixabay.com/videos/id-58846/)",
+    "Amirirani / Pixabay (https://pixabay.com/videos/id-70872/)",
+    "lewickistudio / Pixabay (https://pixabay.com/videos/id-149810/)",
+    "bellergy / Pixabay (https://pixabay.com/videos/id-3741/)",
+    "ertugrulgazikul / Pixabay (https://pixabay.com/videos/id-304330/)",
+    "JCI-21 / Pixabay (https://pixabay.com/videos/id-128677/)",
+    "Amirirani / Pixabay (https://pixabay.com/videos/id-70576/)",
+    "Presidency of Azerbaijan / Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Shehbaz_Sharif_in_2024.jpg) — Shehbaz Sharif, Prime Minister of Pakistan",
+    "N4DRR / Pixabay (https://pixabay.com/videos/id-32458/)",
+    "Department of Foreign Affairs and Trade / Daniel Walding (https://multimedia.dfat.gov.au/Home/Search?Query=%3Fq%3D000141780) — Penny Wong, Foreign Minister (Amman, Jan 2024)",
+    "Life-Of-Vids / Pixabay (https://pixabay.com/videos/id-6414/)",
+    "Cover still: frame of Amirirani / Pixabay (https://pixabay.com/videos/id-70872/)"
+  ],
+  "sources": [
+    "https://www.abc.net.au/news/2026-12-06/australian-killed-in-pakistan-mine-terror-attack/107466834",
+    "https://www.abc.net.au/news/2026-12-05/at-least-two-australians-among-hostages-taken-at-pakistan-mine/107465848",
+    "https://www.al-monitor.com/originals/2026/12/australian-south-african-nationals-among-eight-killed-pakistans-barricks-gold",
+    "https://www.local10.com/news/world/2026/12/05/pakistan-says-all-attackers-are-dead-in-mining-camp-attack-in-which-8-hostages-died/",
+    "https://aapnews.aap.com.au/news/militants-kill-five-at-pakistan-mine-aussie-hostages",
+    "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
+    "https://smartraveller.gov.au/destinations/asia/pakistan"
+  ],
+  "warnings": [
+    "Sensitive story: an Australian has been killed. The Australian has not been named by DFAT or the family; do not name or speculate about the victim's identity. One captured Australian appeared by name in a militant hostage video; that name is deliberately not used anywhere.",
+    "Death toll and nationalities (8 hostages: 1 Australian, 2 South Africans, 5 Pakistanis; all 7 attackers killed) are from Pakistan's Foreign Ministry via Reuters, AP and ABC; DFAT had not issued its own confirmation of the death in the sources checked at 7am AEDT. Figures may be updated.",
+    "Hostage numbers vary by source (about two dozen to 30+); posts and video say 'dozens'. Penny Wong's 'incredibly anxious time for Australian families' remark was made on Saturday, before the death was reported.",
+    "LinkedIn poll skipped (political/sensitive); use comments. X poll also omitted given the death; comments are the call to action.",
+    "SPEAKER: no speaking clips in this video (0 of the 2 required). No reusable footage of anyone speaking about this attack existed yet; Penny Wong (DFAT file footage, Amman, Jan 2024) and Shehbaz Sharif (file photo) are shown silent with name supers.",
+    "PACING: the Sharif photo (5.4s) and the Penny Wong shot (5.7s) are held as single shots, so a person's name super is never shown over unrelated footage.",
+    "Desert and mountain B-roll is generic file footage (shot in Iran and elsewhere), labelled 'File footage', not presented as the Reko Diq site."
+  ],
+  "notes": "Sombre story, tone and mood 'sombre' (new cello track, no sound effects). Cover: cover.png and cover-vertical.png ('Australian killed at Pakistan mine. | Who bears the risk?', number 8 = hostages killed), still from Pixabay desert footage. SPEAKERS: searched footage.cjs speakers 'penny wong' (library, ParlView, DFAT, UNifeed, Commons, DVIDS, NASA, Internet Archive); DFAT for 'pakistan', 'consular', 'travel advice', 'hostage'; UNifeed 'pakistan' (nothing); ParlView titles for 'pakistan', 'consular', 'smartraveller', 'kidnapping' (nothing relevant); Commons video 'Balochistan' (only a July 2026 Shehbaz Sharif statement in Urdu about earlier attacks, which could not be verified for captions, and Commons rate-limited its download). No allowed source had anyone speaking about this attack, so genuine silent footage of Penny Wong and a genuine photo of Shehbaz Sharif are used with name supers. The Sharif portrait (COP29, 2024) is the only rights-cleared photo that downloaded and he is smiling in it; Lara may prefer a text-only post if that reads poorly. Commons was heavily throttled, so no genuine Balochistan landscape photos could be used. If DFAT names the Australian or updates the toll before posting, the bot should check the posts still match.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-06/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-06/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-06/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-06/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-06/video-vertical-1.mp4",
+  "published_at": "2026-12-05T20:35:23.986Z"
+}

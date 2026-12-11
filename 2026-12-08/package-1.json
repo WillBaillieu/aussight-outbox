@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-08",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "science",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "CSIRO's GenCost 2026-27 draft finds Australia's lowest-cost 2050 grid is about 80% renewable (70% large-scale), needing 2.6 times today's solar and wind; stopping the build would lift 2050 generation costs about 8%",
+    "score": 9,
+    "why": "Published 8 Dec 2026 by CSIRO (news release, reprinted 5:18am AEDT) and ABC (5:39am AEDT); under 2 hours old at selection. Relevance 9 (every power bill, national energy policy), debate 8 (how far past least cost to go; long-running nuclear/GenCost dispute), measurable 9 (verified CSIRO figures), timeliness 10 (+1, <12h). Beat deaths-in-custody report (published 7 Dec, 8) and today's RBA decision (not until 2:30pm AEDT)."
+  },
+  "discussion_question": "If an 80 per cent renewable grid is cheapest, should Australia stop there or pay more for net zero?",
+  "x": {
+    "post": "JUST IN: CSIRO's new GenCost draft says Australia's cheapest grid in 2050 is about 80% renewable, needing 2.6x today's solar and wind.\n\nIf an 80 per cent renewable grid is cheapest, should Australia stop there or pay more for net zero?\n\n#AusSight #science",
+    "poll_question": "Australia's cheapest 2050 grid is about 80% renewable. What next?",
+    "poll_options": [
+      "Stop at least cost",
+      "Push on to net zero",
+      "Rethink the mix"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.csiro.au/en/news/All/News/2026/December/New-GenCost-report-finds-Australias-lowest-cost-2050-electricity-system https://www.abc.net.au/news/2026-12-08/renewable-dominant-grid-cheapest-gencost-shows/107462426  Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "linkedin": {
+    "post": "80%. That is the renewable share of Australia's lowest-cost 2050 power grid, according to the CSIRO's GenCost 2026-27 draft, released today with AEMO.\n\nThe draft says solar and wind capacity would need to grow to about 2.6 times current levels, and that electricity costs rise if that build stops. Going to about 97% renewables for net zero raises electricity costs but, CSIRO says, is efficient for the wider economy. Flexible gas keeps a supporting role. Nuclear supporters have long disputed GenCost's assumptions. Feedback closes 4 February 2027.\n\nIf an 80 per cent renewable grid is cheapest, should Australia stop there or pay more for net zero?\n\nTell us what you think below.\n\n#AusSight #Energy",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "results_followup_template": "On the GenCost draft, {top_option_pct}% of {total_votes} voters chose \"{top_option}\".",
+  "credits": [
+    "Matthias_Groeneveld / Pixabay (https://pixabay.com/videos/id-388840/)",
+    "3444753 / Pixabay (https://pixabay.com/videos/id-6644/)",
+    "Kmeel_com / Pixabay (https://pixabay.com/videos/id-83903/)",
+    "DrohnenpilotDeutschland / Pixabay (https://pixabay.com/videos/id-230553/)",
+    "19168820 / Pixabay (https://pixabay.com/videos/id-318540/)",
+    "Parliament of Australia (https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/2944022) — Paul Graham · CSIRO chief energy economist",
+    "Squirrel_photos / Pixabay (https://pixabay.com/videos/id-15525/)",
+    "diddy1960 / Pixabay (https://pixabay.com/videos/id-23470/)",
+    "Parliament of Australia (https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/2944022) — Ted O'Brien · Then shadow energy minister",
+    "Buzzimilian / Pixabay (https://pixabay.com/videos/id-29234/)",
+    "AusSight (None)"
+  ],
+  "sources": [
+    "https://www.csiro.au/en/news/All/News/2026/December/New-GenCost-report-finds-Australias-lowest-cost-2050-electricity-system",
+    "https://www.nationaltribune.com.au/does-electricity-generation-for-net-zero-cost-more",
+    "https://www.abc.net.au/news/2026-12-08/renewable-dominant-grid-cheapest-gencost-shows/107462426",
+    "https://aapnews.aap.com.au/news/ditching-renewables-could-drive-up-power-costs-by-2050",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/2944022",
+    "https://www.aph.gov.au/Parliamentary_Business/Committees/House/Select_Committee_on_Nuclear_Energy/Nuclearpower/Interim_report_for_the_inquiry_into_nuclear_power_generation_in_Australia/B_Hearings_and_witnesses"
+  ],
+  "warnings": [
+    "LinkedIn poll skipped (political/sensitive); use comments.",
+    "The 8% / ~$10/MWh cost of freezing solar and wind at 2026 levels comes from CSIRO's GenCost explainer (via National Tribune reprint) and AAP, not the CSIRO news release itself.",
+    "Both speaking clips are archival: Paul Graham and Ted O'Brien at the House Select Committee on Nuclear Energy, 24 Oct 2024 (labelled on screen). They are not reactions to today's draft.",
+    "Video is 58.7s, above the 40-55s target but under the 60s maximum (two speaking clips total 23s).",
+    "No sound effects in the video: the ElevenLabs key lacks the Sound Effects permission (HTTP 401)."
+  ],
+  "notes": "Story: CSIRO/AEMO GenCost 2026-27 consultation draft, released 8 Dec 2026; feedback to 4 Feb 2027, final report mid-2027. No government or opposition reaction had been published at selection time (about 7am AEDT), so the counter-view is the Coalition's on-record challenge to GenCost's nuclear assumptions at the 2024 nuclear inquiry; Ted O'Brien is labelled 'Then shadow energy minister'. ParlView 2944022 part 2 is not listed in Parliament's API, so it was fetched from the same Parliament HLS store with the standard ParlView sidecar and credit. Footage: ParlView (two speaking clips), Pixabay B-roll (some wind/solar shots are European, labelled File footage); the Australian Lal Lal Wind Farm clip on Commons could not be fetched (Commons throttled). Covers: cover.png and cover-vertical.png, still from Pixabay 388840 (Matthias_Groeneveld). Music: new ElevenLabs track, curious mood. Today's RBA decision (2:30pm AEDT) may be a good on-demand story later.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-08/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-08/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-08/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-08/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-08/video-vertical-1.mp4",
+  "published_at": "2026-12-07T20:24:14.168Z"
+}

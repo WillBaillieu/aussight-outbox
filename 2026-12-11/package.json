@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-11",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "tech-ai",
+  "political_or_sensitive": false,
+  "story": {
+    "headline": "Australia's cyber agency warns a Microsoft .NET flaw, found with help from an unreleased OpenAI model and patched on 9 Dec, is being actively exploited against Australian organisations; Bunnings joins this week's list of breached companies as the PM takes AI-assisted hacking to next week's G20",
+    "score": 9,
+    "why": "ASD's ACSC alert issued about midday AEDT Thu 10 Dec 2026 (ABC live blog 3:17pm AEDT; iTWire 6:42pm AEDT; iTnews 10 Dec), about 19 hours old at selection (7:30am AEDT Fri 11 Dec); Bunnings breach disclosed Thu evening (ABC 6:28pm AEDT); PM's G20/AI-CEO plans 10 Dec. Relevance 10 (active attacks on Australian organisations during a week of major breaches), debate 9 (who should hold powerful bug-finding AI: labs, defenders or governments), measurable 8 (CVE, dates, record counts), timeliness 9. New development on a topic covered on 5 and 9 Dec: this video is about AI-discovered flaws and the G20 push, not the Woolworths/Australia Post breaches themselves. Alternatives: Labor MP Gordon Reid breaks ranks on a gas export tax (10 Dec; 7, single backbencher comment), NEXTDC share raid by Goodman/Digital Realty (10 Dec; 7), eSafety's first under-16 fine for TikTok (10 Dec; 7, repeats 7 Dec topic), Time names Dario Amodei Person of the Year (10 Dec US; 6, thin Australian angle)."
+  },
+  "discussion_question": "If AI finds holes in minutes, should AI labs give defenders their newest models first?",
+  "x": {
+    "post": "JUST IN: Australia's cyber agency says a Microsoft flaw found with help from an OpenAI model is being used against Australian organisations.\n\nIf AI finds holes in minutes, should AI labs give defenders their newest models first?\n\n#AusSight #AI",
+    "poll_question": "Should AI labs give cyber defenders their newest models first?",
+    "poll_options": [
+      "Yes, defenders first",
+      "No, labs should decide",
+      "Government should decide"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302 https://www.itnews.com.au/news/nemesiis-microsoft-web-server-flaw-found-by-melbourne-researcher-under-rapid-attack-631027 https://thenextweb.com/news/australia-global-response-ai-hacks-g20-bunnings  Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "linkedin": {
+    "post": "31 minutes. That is how fast Home Affairs Minister Tony Burke says a software flaw can now be found, down from up to two years.\n\nOn Thursday, the Australian Signals Directorate warned that a Microsoft .NET flaw is being actively exploited against Australian organisations. A researcher found it with an unreleased OpenAI model; Microsoft patched it on 9 December.\n\nThere is no public evidence it caused this week's Woolworths, Australia Post or Bunnings breaches. The PM will raise AI-assisted hacking at next week's G20.\n\nIf AI finds holes in minutes, should AI labs give defenders their newest models first?\n\nTell us what you think below.\n\n#AusSight #AI #cybersecurity",
+    "poll_question": "Should AI labs give cyber defenders their newest models first?",
+    "poll_options": [
+      "Yes, defenders first",
+      "No, labs should decide",
+      "Government should decide"
+    ],
+    "poll_duration_days": 3,
+    "footage_line": "Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "results_followup_template": "On whether AI labs should give cyber defenders their newest models first, {top_option_pct}% of {total_votes} voters chose \"{top_option}\".",
+  "credits": [
+    "ListosParaRodar / Pixabay (https://pixabay.com/videos/id-197208/)",
+    "Coverr-Free-Footage / Pixabay (https://pixabay.com/videos/id-4733/)",
+    "Vimeo-Free-Videos / Pixabay (https://pixabay.com/videos/id-726/)",
+    "Coverr-Free-Footage / Pixabay (https://pixabay.com/videos/id-1625/)",
+    "Coverr-Free-Footage / Pixabay (https://pixabay.com/videos/id-10822/)",
+    "blackmarketmusic / Pixabay (https://pixabay.com/videos/id-136259/)",
+    "Coverr-Free-Footage / Pixabay (https://pixabay.com/videos/id-6395/)",
+    "Parliament of Australia (ParlView) – Tony Burke · Cyber Security Minister, press conference 10 Nov 2026 (https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5120655)",
+    "urban24 / Pixabay (https://pixabay.com/videos/id-110247/)",
+    "chuduyen215 / Pixabay (https://pixabay.com/videos/id-27091/)",
+    "32215527 / Pixabay (https://pixabay.com/videos/id-143777/)",
+    "produccionesluis / Pixabay (https://pixabay.com/videos/id-104490/)",
+    "Parliament of Australia (ParlView) – Anthony Albanese · Prime Minister, press conference 10 Nov 2026 (https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5120655)"
+  ],
+  "sources": [
+    "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+    "https://itwire.com/business-it-news/security/asds-acsc-the-patch-now-people-has-issued-a-new-statement-as-hackers-hit-australian-net-servers",
+    "https://www.itnews.com.au/news/nemesiis-microsoft-web-server-flaw-found-by-melbourne-researcher-under-rapid-attack-631027",
+    "https://ai-tldr.dev/releases/openai-nemesiis-coordinated-vulnerability-response/",
+    "https://thenextweb.com/news/australia-global-response-ai-hacks-g20-bunnings",
+    "https://nz.finance.yahoo.com/news/australia-warns-era-cyberattacks-11-063913925.html",
+    "https://www.abc.net.au/news/2026-12-10/federal-politics-live-blog-labor-mp-calls-for-gas-tax/107481082",
+    "https://g20.utoronto.ca/summits/2026miami.html",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5120655"
+  ],
+  "warnings": [
+    "Third cyber-related Studio video this week (after 5 and 9 Dec); this one leads on the AI-found Microsoft flaw and the G20, not the Woolworths/Australia Post breaches.",
+    "ASD's alert wording is quoted as reported by ABC News and iTWire; the cyber.gov.au alert page itself was not fetched.",
+    "The 31-minute figure is Tony Burke's (ABC radio, 10 Dec 2026, reported in paraphrase); he also cited 10 hours as the typical time to exploit at the start of 2026.",
+    "No public evidence links the .NET flaw (CVE-2026-142748) to the Woolworths, NAB, Australia Post or Bunnings incidents; the video says so.",
+    "'11+ companies' is Tony Burke's count as at 9–10 Dec; the Bunnings figure (about 70,000 customer and supplier records) is Wesfarmers' as reported by ABC News on 10 Dec.",
+    "OpenAI's own post on the flaw was not reachable; the OpenAI-model detail comes from iTnews (10 Dec) and an AI/TLDR summary of OpenAI's post.",
+    "Both speaking clips are from the 10 Nov 2026 Parliament House press conference on AI safety, labelled on screen with that date.",
+    "No sound effects in this render: the ElevenLabs key lacks the Sound Effects permission (HTTP 401). Narration and music are fine."
+  ],
+  "notes": "Cover: cover.png and cover-vertical.png (headline 'AI found the flaw. Hackers struck. | Who gets AI first?', number '31 MIN', still a frame of Pixabay clip 197208 by ListosParaRodar). Speaking clips: Tony Burke and Anthony Albanese, ParlView 5120655 (press conference, 10 Nov 2026); post footage line must say 'Footage: Parliament of Australia (ParlView)'. Burke's and Albanese's 10 Dec remarks (31 minutes; 'humans remain in control') were radio/doorstop interviews with no reusable footage, so the video uses their 10 Nov on-the-record words. No reusable footage of Bunnings, Microsoft or the ASD; generic network/office B-roll from Pixabay is labelled 'File footage'. Wikimedia Commons was rate-limiting this run. Video 57.5 s (inside the 60 s maximum, a little over the 55 s target).",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-11/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-11/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-11/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-11/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-11/video-vertical-1.mp4",
+  "published_at": "2026-12-10T20:31:48.352Z"
+}

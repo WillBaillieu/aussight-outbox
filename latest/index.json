@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-12",
+  "packages": [
+    {
+      "slot": 1,
+      "status": "ready",
+      "headline": "Treasurer Jim Chalmers' mid-year budget update (MYEFO) claims a record $13.2bn net saving, pausing NDIS price caps and trimming home battery rebates, yet the deficit grows from $25.1bn this year to $46.6bn in 2028-29 as tax receipts are revised down",
+      "requested": null,
+      "package_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/latest/package-1.json",
+      "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-12/video-1.mp4",
+      "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-12/video-vertical-1.mp4",
+      "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-12/cover-1.png",
+      "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-12/cover-vertical-1.png",
+      "published_at": "2026-12-11T20:39:02.225Z"
+    }
+  ]
+}

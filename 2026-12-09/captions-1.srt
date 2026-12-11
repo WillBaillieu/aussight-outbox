@@ -1,0 +1,151 @@
+1
+00:00:00,100 --> 00:00:01,737
+Two household names,
+
+2
+00:00:01,737 --> 00:00:03,722
+hacked in one week.
+
+3
+00:00:03,822 --> 00:00:05,006
+About 14 million
+
+4
+00:00:05,006 --> 00:00:06,841
+Woolworths records.
+
+5
+00:00:06,841 --> 00:00:07,851
+Five million Post
+
+6
+00:00:07,851 --> 00:00:09,476
+customers, plus staff
+
+7
+00:00:09,476 --> 00:00:11,153
+details.
+
+8
+00:00:11,253 --> 00:00:12,391
+On Tuesday,
+
+9
+00:00:12,391 --> 00:00:13,900
+Woolworths found a second
+
+10
+00:00:13,900 --> 00:00:15,476
+incident.
+
+11
+00:00:15,576 --> 00:00:16,656
+Here is what it told
+
+12
+00:00:16,656 --> 00:00:18,780
+the market.
+
+13
+00:00:18,880 --> 00:00:20,262
+At Australia Post:
+
+14
+00:00:20,262 --> 00:00:21,806
+names, addresses and
+
+15
+00:00:21,806 --> 00:00:23,208
+emails.
+
+16
+00:00:23,308 --> 00:00:24,748
+Minister Tony Burke says
+
+17
+00:00:24,748 --> 00:00:26,878
+firms can share what went wrong.
+
+18
+00:00:27,028 --> 00:00:28,728
+“the company can,”
+
+19
+00:00:28,728 --> 00:00:30,388
+“without any risk to”
+
+20
+00:00:30,388 --> 00:00:31,788
+“themselves, provide all”
+
+21
+00:00:31,788 --> 00:00:32,308
+“the technical”
+
+22
+00:00:32,308 --> 00:00:33,408
+“information as to what's”
+
+23
+00:00:33,408 --> 00:00:33,928
+“happened with the”
+
+24
+00:00:33,928 --> 00:00:34,748
+“cyberattack to”
+
+25
+00:00:34,748 --> 00:00:35,388
+“government”
+
+26
+00:00:35,638 --> 00:00:36,903
+Deputy Prime Minister
+
+27
+00:00:36,903 --> 00:00:37,995
+Richard Marles,
+
+28
+00:00:37,995 --> 00:00:39,077
+last month:
+
+29
+00:00:39,227 --> 00:00:41,267
+“we have really good”
+
+30
+00:00:41,267 --> 00:00:42,627
+“cyber security,”
+
+31
+00:00:42,627 --> 00:00:43,927
+“uh, protections in place”
+
+32
+00:00:43,927 --> 00:00:44,767
+“right now,”
+
+33
+00:00:44,877 --> 00:00:46,154
+The Opposition's Andrew
+
+34
+00:00:46,154 --> 00:00:48,264
+Hastie wants more.
+
+35
+00:00:48,364 --> 00:00:50,140
+Two big hacks in a week:
+
+36
+00:00:50,140 --> 00:00:51,266
+tougher national cyber
+
+37
+00:00:51,266 --> 00:00:52,578
+rules, or is this on
+
+38
+00:00:52,578 --> 00:00:53,726
+the companies?

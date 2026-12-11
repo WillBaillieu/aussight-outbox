@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-10",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "finance-markets",
+  "political_or_sensitive": false,
+  "story": {
+    "headline": "The US Federal Reserve raises its target range a quarter point to 4–4.25% in a 12–0 vote, its second hike since September, days after President Trump demanded a 'giant' cut; Fed officials' median projection points to about 4.6% by end-2027, as the RBA sits at 4.85% and the Australian dollar hovers near a one-year low",
+    "score": 8,
+    "why": "FOMC statement released 2:00pm EST Wed 9 Dec = 6:00am AEDT Thu 10 Dec (federalreserve.gov; Reuters 11:29am PST), under an hour old at selection (~6:50am AEDT). Relevance 7 (global rates pressure on the Australian dollar and the RBA's February decision; RBA held at 4.85% on 8 Dec after five 2026 hikes), debate 8 (central-bank independence vs the White House; whether the RBA should move again), measurable 9 (official rate, vote, dot plot), timeliness 10 (+1, under 12 hours). Alternatives: NAB online outage blamed on a cyber attack (9 Dec, ~5:44pm AEDT; 7, third cyber story in a week after 5 and 9 Dec videos), TikTok's first under-16 ban fine (9 Dec; 7, repeats the 7 Dec Meta video), home battery scheme fraud claims (10 Dec; 7), MYEFO cuts preview (7)."
+  },
+  "discussion_question": "With the Fed still hiking and the dollar sliding, should the RBA raise again in February or hold?",
+  "x": {
+    "post": "JUST IN: The US Fed lifts rates to 4–4.25% in a unanimous vote, its second hike since September, days after Trump demanded a \"giant\" cut. The RBA sits at 4.85%.\n\nWith the Fed still hiking and the dollar sliding, should the RBA raise again in February or hold?\n\n#AusSight #ausbiz",
+    "poll_question": "After the Fed's hike, what should the RBA do in February?",
+    "poll_options": [
+      "Raise again",
+      "Hold at 4.85%",
+      "Cut"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm https://finance.yahoo.com/news/fed-raises-rates-quarter-percentage-190348138.html https://www.forbes.com.au/news/investing/rba-interest-rate-decision-live-tracker/  Footage: Parliament of Australia (ParlView); Pixabay; Wikimedia Commons"
+  },
+  "linkedin": {
+    "post": "Twelve votes to nil. The US Federal Reserve has raised its target range to 4–4.25%, its second hike since September, days after President Trump called for a \"giant\" cut. Fed officials' median projection points to about 4.6% by the end of 2027.\n\nAt home, the RBA held at 4.85% on Tuesday after five hikes this year, and the Australian dollar is trading near a one-year low. The RBA next meets in February.\n\nWith the Fed still hiking and the dollar sliding, should the RBA raise again in February or hold?\n\nTell us what you think below.\n\n#AusSight #ausbiz #RBA",
+    "poll_question": "After the Fed's hike, what should the RBA do in February?",
+    "poll_options": [
+      "Raise again",
+      "Hold at 4.85%",
+      "Cut"
+    ],
+    "poll_duration_days": 3,
+    "footage_line": "Footage: Parliament of Australia (ParlView); Pixabay; Wikimedia Commons"
+  },
+  "results_followup_template": "On what the RBA should do in February after the Fed's hike, {top_option_pct}% of {total_votes} voters chose \"{top_option}\".",
+  "credits": [
+    "TungArt7 / Pixabay (https://pixabay.com/videos/id-272513/)",
+    "Hassas_Arts / Pixabay (https://pixabay.com/videos/id-59134/)",
+    "olenchic / Pixabay (https://pixabay.com/videos/id-198751/)",
+    "Daniel Torok / Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg)",
+    "Hassas_Arts / Pixabay (https://pixabay.com/videos/id-50623/)",
+    "Vishart35 / Pixabay (https://pixabay.com/videos/id-214822/)",
+    "Parliament of Australia (https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/4947208)",
+    "Galaxy7894 / Pixabay (https://pixabay.com/videos/id-110595/)",
+    "Pexels / Pixabay (https://pixabay.com/videos/id-3584/)",
+    "amylee69 / Pixabay (https://pixabay.com/videos/id-27710/)",
+    "AusSight (None)"
+  ],
+  "sources": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+    "https://finance.yahoo.com/news/fed-raises-rates-quarter-percentage-190348138.html",
+    "https://maseconomics.com/fed-interest-rate-decision-december-2026/",
+    "https://political.org/2026/12/09/federal-reserve-raises-key-interest-rate-by-quarter-point-defying-trumps-calls-for-cuts/",
+    "https://www.foxbusiness.com/politics/trump-calls-giant-cut-federal-interest-rate-time-essence.amp",
+    "https://www.forbes.com.au/news/investing/rba-interest-rate-decision-live-tracker/",
+    "https://www.ibtimes.com.au/australian-dollar-near-one-year-low-rba-holds-rates-1880139",
+    "https://www.rba.gov.au/speeches/2026/sp-gov-2026-09-18.html",
+    "https://www.thenewdaily.com.au/opinion/2026/09/18/rate-rise-wages",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/4947208"
+  ],
+  "warnings": [
+    "Australian dollar 'near a one-year low' rests on IBTimes Australia (1:24am AEDT 10 Dec: about 65.7 US cents; about 65.5 US cents on Tue 8 Dec, its weakest in 12 months); not re-checked after the Fed decision.",
+    "The 4.6% end-2027 figure is the median of Fed officials' December projections (reported by MAS Economics; Reuters reports at least another half-point rise by end-2027). It is a projection, not a commitment.",
+    "Trump's 'giant' cut quote comes from his Truth Social post of 6 Dec 2026, as reported by Fox Business; quoted as his statement, not as evidence.",
+    "The speaking clips date from the RBA hearing of 18 Sep 2026, the day after the Fed's first hike: Ed Husic's 'yesterday' refers to that September hike, which the narration sets up.",
+    "Markets context only; no advice. The poll asks about RBA policy, not investments."
+  ],
+  "notes": "Cover files: cover.png and cover-vertical.png (still: frame of a New York aerial, TungArt7 / Pixabay). Speaking clips: Ed Husic (chair, House Economics Committee) and RBA Governor Michele Bullock, both from ParlView's House Economics Committee hearing of 18 Sep 2026; post footage line must credit Parliament of Australia (ParlView). Footage not obtained: Kevin Warsh speaking (White House swearing-in videos on Wikimedia Commons, public domain) and a Warsh photo could not be downloaded because Commons rate-limited this network (HTTP 429), so Warsh is not named in the video; DVIDS key not set. Trump is shown in his official portrait (public domain). Sound effects skipped: the ElevenLabs key lacks the Sound Effects permission (HTTP 401). Video 57.6s, just over the 55s target but within the 60s maximum.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-10/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-10/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-10/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-10/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-10/video-vertical-1.mp4",
+  "published_at": "2026-12-09T20:31:05.805Z"
+}

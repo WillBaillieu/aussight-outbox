@@ -1,0 +1,135 @@
+1
+00:00:00,100 --> 00:00:01,969
+An AI-found software hole
+
+2
+00:00:01,969 --> 00:00:03,339
+is now being used against
+
+3
+00:00:03,339 --> 00:00:05,760
+Australian organisations.
+
+4
+00:00:05,860 --> 00:00:07,009
+Here is what the Signals
+
+5
+00:00:07,009 --> 00:00:08,933
+Directorate said.
+
+6
+00:00:09,033 --> 00:00:10,275
+It sits in Microsoft
+
+7
+00:00:10,275 --> 00:00:11,425
+software behind many
+
+8
+00:00:11,425 --> 00:00:13,360
+business servers.
+
+9
+00:00:13,460 --> 00:00:15,828
+Found with OpenAI's help,
+
+10
+00:00:15,828 --> 00:00:17,233
+patched, and exploited
+
+11
+00:00:17,233 --> 00:00:19,120
+within days.
+
+12
+00:00:19,220 --> 00:00:20,648
+Tony Burke says finding a
+
+13
+00:00:20,648 --> 00:00:22,030
+flaw can take as little
+
+14
+00:00:22,030 --> 00:00:23,600
+as 31 minutes.
+
+15
+00:00:23,800 --> 00:00:24,940
+“Artificial intelligence”
+
+16
+00:00:24,940 --> 00:00:26,280
+“doesn't, of itself,”
+
+17
+00:00:26,280 --> 00:00:28,080
+“create vulnerabilities,”
+
+18
+00:00:28,080 --> 00:00:29,240
+“but it finds them,”
+
+19
+00:00:29,410 --> 00:00:30,803
+No public evidence links
+
+20
+00:00:30,803 --> 00:00:31,883
+it to this week's big
+
+21
+00:00:31,883 --> 00:00:33,606
+breaches.
+
+22
+00:00:33,706 --> 00:00:34,565
+But the list keeps
+
+23
+00:00:34,565 --> 00:00:35,703
+growing, now with
+
+24
+00:00:35,703 --> 00:00:37,276
+Bunnings.
+
+25
+00:00:37,376 --> 00:00:38,874
+Next week in Miami,
+
+26
+00:00:38,874 --> 00:00:40,580
+the PM meets AI bosses
+
+27
+00:00:40,580 --> 00:00:41,939
+at the G20.
+
+28
+00:00:42,139 --> 00:00:43,359
+“Our task is to make”
+
+29
+00:00:43,359 --> 00:00:45,079
+“sure that we shape AI”
+
+30
+00:00:45,079 --> 00:00:47,539
+“rather than AI shape us.”
+
+31
+00:00:47,789 --> 00:00:49,252
+If AI finds holes in
+
+32
+00:00:49,252 --> 00:00:50,970
+minutes, should AI labs
+
+33
+00:00:50,970 --> 00:00:51,911
+give defenders their
+
+34
+00:00:51,911 --> 00:00:53,708
+newest models first?

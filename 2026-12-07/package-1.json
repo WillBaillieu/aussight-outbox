@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-07",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "tech-ai",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "Meta says it has removed 1.5 million Australian under-16 accounts in the first year of the social media ban (750,000 since July), crediting stronger AI detection; Communications Minister Anika Wells says there are still far too many kids on social media",
+    "score": 9,
+    "why": "Published 6 Dec 2026 (ABC News 6:50pm AEDT, Ange Lavoipierre; Guardian Australia the same day) from Meta's own figures, three days before the world-first ban turns one (10 Dec). Australian relevance 10 (every family, a federal law), debate 9 (is the ban working; enforcement vs rethink), measurable 9 (1.5M removals, 81% still on, $109.2M max fines), timeliness 8 (about 12 hours old, freshest qualifying story in a quiet Sunday news cycle). Not covered in the last 60 topics."
+  },
+  "discussion_question": "If most under-16s are still on, should Canberra get tougher or rethink the ban?",
+  "x": {
+    "post": "JUST IN: Meta says it has removed 1.5 million Australian under-16 accounts as the social media ban nears its first birthday. The minister says far too many kids are still on.\n\nIf most under-16s are still on, should Canberra get tougher or rethink the ban?\n\n#AusSight #AI",
+    "poll_question": "If most under-16s are still on, should Canberra get tougher or rethink the ban?",
+    "poll_options": [
+      "Get tougher",
+      "Rethink the ban",
+      "Give it more time"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.abc.net.au/news/2026-12-06/meta-removes-750-000-more-under-16s-accounts/107467630 https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says https://www.abc.net.au/news/2026-07-31/most-australian-teens-still-on-social-media-after-ban/106983414 https://www.infrastructure.gov.au/department/media/news/stronger-online-safety-laws-pass  Footage: Parliament of Australia (ParlView); Pixabay; photo DFAT/Sarah Hodges via Wikimedia Commons (CC BY 4.0)"
+  },
+  "linkedin": {
+    "post": "1.5 million. That's how many Australian under-16 accounts Meta says it has removed since the social media ban began, 750,000 of them since July, citing AI detection.\n\nCommunications Minister Anika Wells says \"there are still far too many kids on social media\". eSafety is investigating Meta, Snapchat, TikTok and YouTube, and its survey found 81% of under-16s still used a restricted platform in March. headspace has warned many young people seek help online.\n\nThe ban turns one on Thursday.\n\nIf most under-16s are still on, should Canberra get tougher or rethink the ban? Tell us what you think below.\n\n#AusSight #auspol",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: Parliament of Australia (ParlView); Pixabay; photo DFAT/Sarah Hodges via Wikimedia Commons (CC BY 4.0)"
+  },
+  "results_followup_template": "Of {total} votes on X, {get_tougher}% said Canberra should get tougher on platforms, {rethink}% said rethink the ban and {more_time}% said give it more time.",
+  "credits": [
+    "dearkrishna / Pixabay",
+    "magicmore / Pixabay",
+    "anijom / Pixabay",
+    "Activedia / Pixabay",
+    "Coverr-Free-Footage / Pixabay",
+    "Antigone Davis · Meta global head of safety: Parliament of Australia (ParlView)",
+    "Natures_Embrace / Pixabay",
+    "Squirrel_photos / Pixabay",
+    "padmajatutorials40 / Pixabay",
+    "Amorn_mimi / Pixabay",
+    "klimkin / Pixabay",
+    "Nicola Palfrey · headspace: Parliament of Australia (ParlView)",
+    "AusSight",
+    "Department of Foreign Affairs and Trade (DFAT)/Sarah Hodges / Wikimedia Commons",
+    "Cover still: Amorn_mimi / Pixabay"
+  ],
+  "sources": [
+    "https://www.abc.net.au/news/2026-12-06/meta-removes-750-000-more-under-16s-accounts/107467630",
+    "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
+    "https://www.abc.net.au/news/2026-07-31/most-australian-teens-still-on-social-media-after-ban/106983414",
+    "https://www.infrastructure.gov.au/department/media/news/stronger-online-safety-laws-pass",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/2790640",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/3033559",
+    "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/SocialMediaMinimumAge/Report/Chapter_2_-_Views_on_the_bill"
+  ],
+  "warnings": [
+    "LinkedIn poll skipped (political/sensitive); use comments.",
+    "The 1.5 million figure is Meta's own count of accounts removed, not children; Meta has not said how many adults were wrongly flagged.",
+    "Instagram and Facebook split: Guardian reports 477,000 Facebook accounts, ABC rounds it to 500,000; the video and posts say 'nearly half a million' / 477K.",
+    "The 81% figure is from eSafety's survey of under-16s in March 2026 (released July 2026), the latest published; 'most under-16s are still on' in the question rests on that survey.",
+    "Both speaking clips are archival 2024 committee evidence (Antigone Davis, Meta, 4 Sep 2024; Nicola Palfrey, headspace, 25 Nov 2024), labelled with their dates on screen.",
+    "Video is 59.5 s, at the top of the 40-60 s range (narration pace).",
+    "No sound effects: the ElevenLabs key does not have Sound Effects switched on (HTTP 401). Music and narration are fine."
+  ],
+  "notes": "Story chosen from a 48-hour scan (20+ searches across all five focus areas). Runners-up: Albanese says he will lead Labor to the 2028 election after the Victorian loss (score 7, mostly reaction); Google and Mozilla phasing out P-256 encryption after the NSA's AI warning (7, thin Australian angle, 5 Dec); MYEFO savings (Friday) and the RBA decision (Tuesday) are still to come. Speakers: Antigone Davis (Meta global head of safety) from ParlView, Joint Select Committee on Social Media and Australian Society, 4 Sep 2024; Nicola Palfrey (headspace, named as headspace's witness in the committee report) from ParlView, Senate inquiry into the Social Media Minimum Age Bill, 25 Nov 2024. No ParlView footage of Anika Wells or Julie Inman Grant could be located in time (the 2026 Estimates recordings are 14 hours long and ParlView caption search failed), so Wells is shown with her genuine DFAT/Commons photo on a profile card with her 6 Dec quote from ABC News. Footage line must say 'Footage: Parliament of Australia (ParlView)'. Cover: out/2026-12-07-meta-under-16-accounts/cover.png and cover-vertical.png ('Meta pulls teen accounts. Is the ban working?', 1.5M), still from Pixabay (Amorn_mimi). Music: new reflective track.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-07/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-07/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-07/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-07/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-07/video-vertical-1.mp4",
+  "published_at": "2026-12-06T20:40:40.097Z"
+}
