@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-13",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "politics",
+  "political_or_sensitive": false,
+  "story": {
+    "headline": "CASA investigates after Western Sydney Airport's fire station ran a category below standard for almost five hours as a Singapore Airlines A350 landed on 4 Dec; Airservices says no rule was broken, the firefighters' union says the system is under pressure",
+    "score": 8,
+    "why": "Published 5:51am AEDT Sun 13 Dec 2026 by ABC News (new development: CASA probe of 4 Dec fire-station understaffing), building on ABC 7.30's leaked digital-tower fault reports (7 Dec). Australian relevance 3 (Commonwealth-owned national airport, Sydney travellers, aviation safety), debate 2 (teething problems vs hold growth), measurable 1.5 (category 8 to 6, ~5 hours, 10-14 arrivals/hr), timeliness 1.5 (+1 under 12 hours, capped). Other candidates scanned: Trump-Putin holiday ceasefire claim (7, thin Australian angle, ~24h old), Friday's ASX sell-off (7, >36h old, markets covered 10 Dec), cyber-attack wave incl. Virgin and David Jones (7, covered 5, 9 and 11 Dec), Bondi anniversary (tomorrow; royal commission report due 18 Dec)."
+  },
+  "discussion_question": "Are Western Sydney Airport's faults teething problems, or a reason to hold flights back?",
+  "x": {
+    "post": "JUST IN: CASA is investigating after Western Sydney Airport's fire station ran below its required level for almost five hours. Airservices says no rule was broken.\n\nAre Western Sydney Airport's faults teething problems, or a reason to hold flights back?\n\n#AusSight #auspol",
+    "poll_question": "Are Western Sydney Airport's faults teething problems, or a reason to hold flights back?",
+    "poll_options": [
+      "Teething problems",
+      "Hold flights back",
+      "Too early to tell"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.abc.net.au/news/2026-12-13/casa-probes-western-sydney-airport-fire-station-understaffing/107491064  https://www.abc.net.au/news/2026-12-07/western-sydney-airport-digital-tower-plagued-with-faults/107466208  https://australianaviation.com.au/2026/12/western-sydneys-digital-tower-is-safe-insists-airservices/  https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5056353  Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "linkedin": {
+    "post": "Almost five hours. That's how long the fire station at Western Sydney International ran a category below its standard on 4 December, after one officer was absent as a Singapore Airlines A350 landed.\n\nCASA is now investigating. Airservices says no rule was broken and firefighter numbers stayed above the minimum; the firefighters' union calls it \"a sign of a system under pressure\". It follows leaked reports of camera faults at the airport's digital tower, where CASA limits arrivals to about 10 to 14 an hour.\n\nAre Western Sydney Airport's faults teething problems, or a reason to hold flights back? Tell us what you think below.\n\n#AusSight #auspol",
+    "poll_question": "Are Western Sydney Airport's faults teething problems, or a reason to hold flights back?",
+    "poll_options": [
+      "Teething problems",
+      "Hold flights back",
+      "Too early to tell"
+    ],
+    "poll_duration_days": 3,
+    "footage_line": "Footage: Parliament of Australia (ParlView); Pixabay."
+  },
+  "results_followup_template": "Of {total} votes, {pct_teething}% called Western Sydney Airport's faults teething problems, {pct_hold}% said hold flights back and {pct_unsure}% said it's too early to tell.",
+  "credits": [
+    "Parliament of Australia (ParlView): Bridget McKenzie and Jim Betts, Senate Estimates, 26 Oct 2026",
+    "Kanenori / Pixabay",
+    "kikiessam / Pixabay",
+    "Life-Of-Vids / Pixabay",
+    "Drag0negr0 / Pixabay",
+    "gdoomin / Pixabay",
+    "joergip31 / Pixabay",
+    "Solarselle77 / Pixabay",
+    "bernswaelz / Pixabay (photo)",
+    "onkelglocke / Pixabay (cover photo)",
+    "Music: ElevenLabs Music (composed for this video)",
+    "Narration: AI voice (ElevenLabs)"
+  ],
+  "sources": [
+    "https://www.abc.net.au/news/2026-12-13/casa-probes-western-sydney-airport-fire-station-understaffing/107491064",
+    "https://www.abc.net.au/news/2026-12-07/western-sydney-airport-digital-tower-plagued-with-faults/107466208",
+    "https://australianaviation.com.au/2026/12/western-sydneys-digital-tower-is-safe-insists-airservices/",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5056353",
+    "https://en.wikipedia.org/wiki/Western_Sydney_International_Airport"
+  ],
+  "warnings": [
+    "Fire-station figures (category 6 for almost five hours, 10:40pm arrival) come from Airservices via a single outlet, ABC News (13 Dec); CASA's investigation is as reported by the ABC.",
+    "Camera-fault count (at least 10, Oct–Nov) is from leaked incident reports reported by ABC 7.30 (7 Dec) and repeated by Australian Aviation; Airservices did not dispute the descriptions.",
+    "The video is 58 seconds (inside the 60-second maximum, above the 40–55 target).",
+    "No sound effects in the video: the ElevenLabs key lacks the Sound Effects permission (renderer warning)."
+  ],
+  "notes": "Covers: cover.png and cover-vertical.png from out/2026-12-13-western-sydney-airport-fire-cover/ (cover photo: airport fire tender, onkelglocke / Pixabay, not at Western Sydney). Speaking clips: Senator Bridget McKenzie and Infrastructure Secretary Jim Betts at Senate Estimates on 26 Oct 2026 (the day after passenger flights began), praising the project as on time and on budget, with Betts adding that an audit will 'throw light on this'. Both clips pre-date the fire-station and camera-fault reports; the narration frames them as opening-week comments. No footage or photo was available of Wes Garrett (union), CASA or Airservices officials; Airservices and CASA Estimates sessions were not in the archived ParlView recording, and Wikimedia Commons timed out, so there is no Western Sydney Airport footage itself; airport, fire-tender and camera B-roll is generic Pixabay (some shots show other airlines and a Bremen airport fire tender, labelled as file footage). Footage line must say Parliament of Australia (ParlView).",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-13/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-13/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-13/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-13/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-13/video-vertical-1.mp4",
+  "published_at": "2026-12-12T20:27:45.741Z"
+}

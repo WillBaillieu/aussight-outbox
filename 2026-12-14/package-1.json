@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-14",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "politics",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "Labor's primary vote falls to a record-low 25% in Newspoll, third behind the Coalition and One Nation (26% each); Taylor leads Albanese 44–39 as better PM, as an ANUpoll finds record financial stress (35.9%)",
+    "score": 9,
+    "why": "Newspoll published by The Australian for Monday 14 Dec; AAP report timestamped 3:35am AEDT 14 Dec, TickerNews 9:08pm AEDT 13 Dec; ANUpoll analysis on ABC News 5:00am AEDT 14 Dec. Under 12 hours old (+1 timeliness). National relevance 3/3, debate 3/3, measurable outcomes 2/2, timeliness 1+. Picked over the Bondi attack anniversary (commemoration, no new development until the royal commission report on 18 Dec)."
+  },
+  "discussion_question": "With no election due until 2028, is Labor's record low a warning to heed or a midterm slump?",
+  "x": {
+    "post": "JUST IN: Labor's primary vote falls to 25% in Newspoll, its lowest ever, behind the Coalition and One Nation on 26%. Taylor leads Albanese 44–39 as better PM.\n\nWith no election due until 2028, is Labor's record low a warning to heed or a midterm slump?\n\n#AusSight #auspol",
+    "poll_question": "Labor's record Newspoll low is…",
+    "poll_options": [
+      "A warning to heed",
+      "A midterm slump",
+      "Too early to tell"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://au.news.yahoo.com/tide-turns-coalition-labor-hits-163500562.html https://www.thenewdaily.com.au/news/politics/australian-politics/2026/12/14/labor-hits-new-low-in-poll https://tickernews.co/labor-slips-to-record-low-as-coalition-rebounds-in-newspoll/ https://www.abc.net.au/news/2026-12-14/anupoll-dissatisfaction-grows/107494582  Footage: Parliament of Australia (ParlView); Pixabay (agmclellan, Squirrel_photos, Joshua_Willson, u_jykqsydyda)"
+  },
+  "linkedin": {
+    "post": "25%. That is Labor's primary vote in today's Newspoll, its lowest since the poll began tracking primary votes in 1985 and below Julia Gillard's 26% in 2011.\n\nThe Coalition and One Nation are level on 26%, the Greens on 15%. Angus Taylor leads Anthony Albanese 44–39 as better prime minister.\n\nA separate ANUpoll of 3,574 Australians found a record 35.9% in financial stress. The ABC reports the government is weighing a reset over summer.\n\nWith no election due until 2028, is Labor's record low a warning to heed or a midterm slump? Tell us what you think below.\n\n#AusSight #auspol",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: Parliament of Australia (ParlView); Pixabay (agmclellan, Squirrel_photos, Joshua_Willson, u_jykqsydyda)"
+  },
+  "results_followup_template": "On X, {result_warning}% called Labor's record Newspoll low a warning to heed, {result_slump}% a midterm slump and {result_early}% said it was too early to tell.",
+  "credits": [
+    "Parliament of Australia (ParlView): House of Representatives Question Time, 26 Nov 2026 (Angus Taylor, Anthony Albanese, chamber)",
+    "agmclellan / Pixabay",
+    "Squirrel_photos / Pixabay (incl. cover still)",
+    "Joshua_Willson / Pixabay",
+    "u_jykqsydyda / Pixabay",
+    "Music: ElevenLabs Music (composed for AusSight)"
+  ],
+  "sources": [
+    "https://au.news.yahoo.com/tide-turns-coalition-labor-hits-163500562.html",
+    "https://www.thenewdaily.com.au/news/politics/australian-politics/2026/12/14/labor-hits-new-low-in-poll",
+    "https://tickernews.co/labor-slips-to-record-low-as-coalition-rebounds-in-newspoll/",
+    "https://www.abc.net.au/news/2026-12-14/anupoll-dissatisfaction-grows/107494582",
+    "https://newsdive.net/2026/12/13/albanese-weighs-political-reboot-after-poll-reveals-troubling-outlook/",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5125918"
+  ],
+  "warnings": [
+    "LinkedIn poll skipped (political/sensitive); use comments.",
+    "Newspoll figures are from The Australian's paywalled report, verified through AAP (via Yahoo News), The New Daily and TickerNews; fieldwork 'Monday to Thursday last week', 1,232 voters online.",
+    "ANUpoll figures (35.9% financial stress, 3,574 adults, Oct–Nov 2026) are from the ABC's report and a second outlet; the ANU report itself was not found online yet.",
+    "No sound effects in the video: the ElevenLabs key lacks Sound Effects permission (HTTP 401). Narration and music are present.",
+    "Today is the first anniversary of the Bondi terror attack (national minute of silence 6:42pm AEDT). Consider timing the post away from the commemoration; the video and posts do not mention it."
+  ],
+  "notes": "Cover files: cover.png (1080x1350) and cover-vertical.png (1080x1920), Parliament House still by Squirrel_photos / Pixabay, headline 'Labor slips to third. Warning or midterm slump?', number 25%. Speaking clips: Angus Taylor's Question Time question and Anthony Albanese's answer to it (26 Nov 2026, ParlView). Pauline Hanson is not shown: ParlView and the speaker search had no recent clip of her and Wikimedia Commons was throttling, so no photo could be fetched. Two-party preferred figures were reported inconsistently (one outlet gave 53–47 to the Coalition, AAP gave none), so they were left out. Video is 55.6s.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-14/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-14/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-14/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-14/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-14/video-vertical-1.mp4",
+  "published_at": "2026-12-13T20:31:06.623Z"
+}

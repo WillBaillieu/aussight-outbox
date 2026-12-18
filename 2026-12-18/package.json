@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-18",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "finance-markets",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "Woolworths shelves thin out before Christmas as cyber attacks keep online shopping offline until 2027; Cyber Security Minister Tony Burke tells Australians to 'buy what you need' while New Zealand advises households to keep three days of supplies",
+    "score": 9,
+    "why": "Burke's Parliament House press conference was recorded 3:20pm AEDT Thu 17 Dec 2026 (ParlView 5224425); Reuters 'warns against panic buying' report 12:07pm 17 Dec; ABC staff-briefing report 7:50am AEDT 17 Dec. New development today vs earlier Woolworths coverage (5 and 9 Dec): shelf shortages, the panic-buying warning and NZ's stockpile advice. Scores: Australian relevance 10/10 (about a third of the grocery market), debate 9 (stock up vs buy what you need), measurable 8 ($180m sales hit, online back in 2027), timeliness +1 (under 24h). Speech check +1: Burke speaking on camera at this event (ParlView). Runner-up: ABS November jobs (unemployment 4.8%, full-time jobs down 41,800; released 11:30am AEDT 17 Dec), scored 8 but no on-camera speeches from this release."
+  },
+  "discussion_question": "Should Australia tell households to keep three days of supplies, like New Zealand?",
+  "x": {
+    "post": "JUST IN: Cyber attacks leave gaps on Woolworths shelves before Christmas. Tony Burke says \"buy what you need\", while New Zealand tells households to keep three days of supplies.\n\nShould Australia tell households to keep three days of supplies, like New Zealand?\n\n#AusSight #ausbiz",
+    "poll_question": "Should Australia tell households to keep three days of supplies, like New Zealand?",
+    "poll_options": [
+      "Yes, keep three days",
+      "No, buy what you need",
+      "Only if it gets worse"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5224425 https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074 https://www.investing.com/news/stock-market-news/australias-opposition-plans-to-summon-woolworths-executives-over-cyberattack-5091427  Footage: Parliament of Australia (ParlView); Pixabay; AusSight illustration"
+  },
+  "linkedin": {
+    "post": "$180 million in sales lost in six days, and gaps on supermarket shelves a week before Christmas.\n\nWoolworths' online shopping stays offline until the new year after cyber attacks, and supply lines are running by hand. Cyber Security Minister Tony Burke's message on Thursday: buy what you need, because hoarding creates shortages. New Zealand's emergency agency has gone the other way, telling households to keep three days of supplies.\n\nShould Australia tell households to keep three days of supplies, like New Zealand?\n\nTell us what you think below.\n\n#AusSight #ausbiz",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: Parliament of Australia (ParlView); Pixabay; AusSight illustration"
+  },
+  "results_followup_template": "On X, {result_pct}% of {votes} voters chose \"{top_option}\" when asked whether Australia should tell households to keep three days of supplies, like New Zealand.",
+  "credits": [
+    "Parliament of Australia (https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5224425)",
+    "Coverr-Free-Footage / Pixabay (https://pixabay.com/videos/id-4730/)",
+    "Coverr-Free-Footage / Pixabay (https://pixabay.com/videos/id-147/)",
+    "u_t230tq6rtc / Pixabay (https://pixabay.com/videos/id-143479/)",
+    "AlexKopeykin / Pixabay (https://pixabay.com/videos/id-154950/)",
+    "useche360 / Pixabay (https://pixabay.com/videos/id-204218/)",
+    "AusSight illustration (footage/cache/illus-woolworths-gaps-map.mp4)",
+    "Coverr-Free-Footage / Pixabay (https://pixabay.com/videos/id-151/)",
+    "Buvrix27 / Pixabay (https://pixabay.com/videos/id-1735/)",
+    "Clement_tos / Pixabay (https://pixabay.com/videos/id-134576/)",
+    "Squirrel_photos / Pixabay (https://pixabay.com/videos/id-28372/)",
+    "AusSight (assets/brand/closing-sting.mp4)",
+    "Cover still: frame of Coverr-Free-Footage / Pixabay (pixabay.com/videos/id-4730)"
+  ],
+  "sources": [
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5224425",
+    "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074",
+    "https://www.investing.com/news/stock-market-news/australias-opposition-plans-to-summon-woolworths-executives-over-cyberattack-5091427",
+    "https://cyprus-mail.com/2026/12/17/australia-warns-against-panic-buying-as-woolworths-cyberattack-disrupts-christmas-supplies",
+    "https://thenightly.com.au/australia/woolworths-cyberattack-online-shutdown-could-last-until-easter-as-tony-burke-urges-shoppers-not-to-panic-buy-c-23312322",
+    "https://stockwirex.com/asx-stock-news/consumer-staples/wow-woolworths-group-cyber-incident-update-december-2026/",
+    "https://kiosknews.app/article/1b8b5752478dc230",
+    "https://en.sedaily.com/world/2026/12/16/new-zealand-urges-3-day-food-stockpile-after-woolworths"
+  ],
+  "warnings": [
+    "LinkedIn poll skipped (political/sensitive); use comments.",
+    "The $180m figure is Woolworths' own estimate of group sales lost 8–13 Dec 2026 (ASX update, 14 Dec); losses since then are not included.",
+    "Bardwell's '1980' line is from an internal staff briefing on 16 Dec, as reported by ABC News (17 Dec); not a public statement.",
+    "'About a third of the grocery market' is Reuters' description (17 Dec 2026).",
+    "New Zealand's three-day advice comes from its National Emergency Management Agency (reported by the Guardian and others, 14–16 Dec 2026); AusSight read secondary reports, not NEMA's own page."
+  ],
+  "notes": "Cover: out/…/cover.png and cover-vertical.png, headline 'Hack leaves Woolworths shelves bare. | Should we stock up?' with $180m; still is a frame of a Pixabay supermarket clip. A CC0 Commons photo of empty produce shelves at Woolworths Preston South (Dec 2026) and Commons photos of Woolworths stores could not be downloaded (Wikimedia Commons rate-limited this network), so licensed Pixabay supermarket and logistics B-roll was used instead. SPEAKERS: two speaking clips of Tony Burke (ParlView press conference, Parliament House, 17 Dec 2026); Amanda Bardwell's words on an excerpt card (no licensed footage or photo of her found). Searched: standing library, ParlView (latest 3 days, 'press conference', 'Chalmers'), Commons (images; rate-limited). No second person found speaking on camera about this story; James Paterson's 'highly likely' hearing comment exists only in Reuters reporting. Map illustration shows Burke's own regional rundown. Video 56.6s (slightly over the 40–50s target, under the 60s cap). Footage line must say 'Footage: Parliament of Australia (ParlView)'.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-18/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-18/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-18/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-18/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-18/video-vertical-1.mp4",
+  "published_at": "2026-12-17T20:34:31.409Z"
+}

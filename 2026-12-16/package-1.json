@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-16",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "tech-ai",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "Trump tells the G20 the US 'totally rejects' any global regime to over-regulate AI and will discuss guardrails with Xi instead, as Albanese, Britain, Brazil and France press for safeguards; the Miami summit ends with pledges but no binding AI rules",
+    "score": 8,
+    "why": "Freshest qualifying headline: AAP report published 4:34am AEDT Wed 16 Dec (5:34pm UTC 15 Dec) on the G20's final day in Miami; Trump's remarks at Tuesday's plenary (US time) per Reuters/NBC/USA Today. Australian relevance 8 (PM pressed for AI safeguards; Canberra has accepted 18 AI safety recommendations after an AI-powered breach; recent AI-enabled cyber attacks on Australian organisations), debate 9 (national vs global AI rules), measurable 7, timeliness 10 (under 12 hours). Alternatives: State of the Climate 2026 (BoM/CSIRO, 1.59°C warming; released 15 Dec, now ~24h old, est. 7.5); Albanese–Trump G20 meeting (no detail released, 6); Woolworths cyber supply gaps (repeat topic, 6)."
+  },
+  "discussion_question": "If Washington won't back global AI rules, should Australia push ahead alone or wait for a global deal?",
+  "x": {
+    "post": "JUST IN: Trump tells the G20 the US \"totally rejects\" a global regime to over-regulate AI. Albanese and others pushed for safeguards; no binding rules agreed.\n\nIf Washington won't back global AI rules, should Australia push ahead alone or wait for a global deal?\n\n#AusSight #AI",
+    "poll_question": "If Washington won't back global AI rules, should Australia push ahead alone or wait for a global deal?",
+    "poll_options": [
+      "Push ahead alone",
+      "Wait for a global deal",
+      "Unsure"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://au.news.yahoo.com/pm-pushes-ai-safeguard-despite-173426509.html https://www.pm.gov.au/media/doorstop-miami https://www.yahoo.com/news/politics/articles/g20-leaders-press-trump-rein-203302942.html https://www.aljazeera.com/news/2026/11/10/australia-tightens-ai-oversight-rules-after-openai-government-breach  Footage: Parliament of Australia (ParlView); Pixabay. Photo: Daniel Torok / Wikimedia Commons"
+  },
+  "linkedin": {
+    "post": "The US \"totally rejects\" any global regime to over-regulate AI, Donald Trump told G20 leaders in Miami on Tuesday (US time). He says he will discuss guardrails with China's Xi Jinping instead.\n\nAnthony Albanese pushed the other way: \"Humans must remain in control of artificial intelligence.\" Britain, Brazil and France also pressed for safeguards. The summit ended with pledges, but no binding AI rules.\n\nAt home, Canberra has accepted 18 AI safety recommendations, including mandatory reporting when AI goes rogue.\n\nIf Washington won't back global AI rules, should Australia push ahead alone or wait for a global deal?\n\nTell us what you think below.\n\n#AusSight #AI #auspol",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: Parliament of Australia (ParlView); Pixabay. Photo: Daniel Torok / Wikimedia Commons"
+  },
+  "results_followup_template": "In our poll, {result_1}% said Australia should push ahead alone on AI rules, {result_2}% said wait for a global deal and {result_3}% were unsure ({votes} votes).",
+  "credits": [
+    "WhiteHatDesigner / Pixabay — https://pixabay.com/videos/id-345428/",
+    "lazarosv / Pixabay — https://pixabay.com/videos/id-242599/",
+    "TPMotion / Pixabay — https://pixabay.com/videos/id-83152/",
+    "MarcioRivera / Pixabay — https://pixabay.com/videos/id-6474/",
+    "geronimovlogs4u / Pixabay — https://pixabay.com/videos/id-173725/",
+    "Parliament of Australia (Anthony Albanese · Prime Minister) — https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5120655",
+    "iwsky / Pixabay — https://pixabay.com/videos/id-262696/",
+    "arnaud156 / Pixabay — https://pixabay.com/videos/id-9473/",
+    "riaz-baloch / Pixabay — https://pixabay.com/videos/id-168485/",
+    "riaz-baloch / Pixabay — https://pixabay.com/videos/id-215500/",
+    "Squirrel_photos / Pixabay — https://pixabay.com/videos/id-15525/",
+    "olenchic / Pixabay — https://pixabay.com/videos/id-176794/",
+    "Parliament of Australia (Tony Burke · Cyber Security Minister) — https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5120655",
+    "AusSight — AusSight brand animation",
+    "Daniel Torok / Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+  ],
+  "sources": [
+    "https://au.news.yahoo.com/pm-pushes-ai-safeguard-despite-173426509.html",
+    "https://usnewsamerica.com/trump-says-he-will-talk-to-xi-about-ai-guardrails-at-g20-in-doral-while-rejecting-a-global-regime/",
+    "https://mlq.ai/news/trump-tells-g20-the-us-totally-rejects-global-rules-on-superintelligence/",
+    "https://www.yahoo.com/news/politics/articles/g20-leaders-press-trump-rein-203302942.html",
+    "https://www.malaymail.com/news/world/2026/12/15/uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027/247216",
+    "https://www.pm.gov.au/media/doorstop-miami",
+    "https://www.aljazeera.com/news/2026/11/10/australia-tightens-ai-oversight-rules-after-openai-government-breach",
+    "https://www.minister.industry.gov.au/t-ayres/media/strengthening-australia-against-ai-driven-cyber-incidents",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5120655"
+  ],
+  "warnings": [
+    "LinkedIn poll skipped (political/sensitive); use comments.",
+    "Trump's G20 quotes ('totally rejects' a 'globalist regime' to over-regulate superintelligence; 'we want to see if guardrails will be necessary') are as reported by Reuters, NBC News and USA Today; the routine could only read them through secondary reports (the original pages blocked automated access) and no official White House transcript was found yet.",
+    "Lula, Macron and Burnham positions are from AFP reports of 14-15 Dec (US time).",
+    "Both speaking clips (Albanese, Burke) are from the 10 Nov 2026 Parliament House press conference announcing the AI Rapid Review response, not from the G20; the on-screen super dates them.",
+    "No sound effects in this render: the ElevenLabs key lacks the Sound Effects permission (music and narration are fine)."
+  ],
+  "notes": "Video 56.0s (slightly above the 40-55s target, under the 60s maximum). Cover: cover.png and cover-vertical.png, headline 'Trump rejects global AI rules. Should Australia go it alone?', still a frame of Pixabay 6474 (MarcioRivera, Miami causeway). Speakers: Anthony Albanese and Tony Burke (ParlView 5120655, 10 Nov 2026); the Albanese line ('We've seen what happened in other parts of the world without guardrails or standards') is a different moment from the 11 Dec video's Albanese clip, cut into its own file. No reusable footage of Trump speaking was found (Commons timed out, Internet Archive/UNifeed/NASA had nothing, DVIDS needs an API key), so he appears as his official public-domain portrait on a profile card with his reported words. No footage of the G20 itself was available; Miami B-roll is labelled 'File footage'. Today's story follows the 11 Dec AI-hacking video, but this is the G20 outcome, a new development. Footage line must say 'Footage: Parliament of Australia (ParlView)'.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-16/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-16/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-16/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-16/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-16/video-vertical-1.mp4",
+  "published_at": "2026-12-15T20:34:00.829Z"
+}

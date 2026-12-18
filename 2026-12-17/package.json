@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-17",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "politics",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "Cyber attacks reach police: the AFP suspends ACT online crime reporting and NSW Police takes two portals offline, as Legal Aid NSW is breached, Origin Energy reports a second incident in a week and the PM calls national cabinet",
+    "score": 9,
+    "why": "Relevance 3/3 (police, legal aid and an energy retailer used by millions), debate 2/2 (who leads cyber defence: Canberra or the states), measurable 2/2, timeliness 2/3 (+1: AFP statement published about 6:40pm AEDT Wed 16 Dec; NSW Police, Legal Aid NSW and Origin disclosures Wed 16 Dec, ABC 11:57am AEDT; iTnews update 6:25am AEDT Thu 17 Dec). New development on the cyber wave covered 9 and 11 Dec: the attacks have moved from companies to public services. Speeches: no licensed video of anyone speaking at this week's events (PM's Miami press conference exists only as a pm.gov.au transcript; ParlView has nothing new, Parliament not sitting); words used on excerpt/quote cards. Runners-up: RBA sells ~36 tonnes of gold (speech 15 Dec, >24h, 7); skilled-migration points overhaul (15 Dec, 7); US Energy Secretary disputes Albanese's renewables claim at G20 (G20 covered yesterday, 7)."
+  },
+  "discussion_question": "If hackers can take police offline, should Canberra set cyber rules for the states?",
+  "x": {
+    "post": "JUST IN: Police in NSW and the ACT switch off online crime reporting as cyber attacks spread; Origin Energy reports a second incident and the PM calls national cabinet.\n\nIf hackers can take police offline, should Canberra set cyber rules for the states?\n\n#AusSight #auspol",
+    "poll_question": "If hackers can take police offline, should Canberra set cyber rules for the states?",
+    "poll_options": [
+      "Yes, national rules",
+      "No, states decide",
+      "Shared standards"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.itnews.com.au/news/nsw-act-police-take-online-reporting-services-offline-631172  https://www.abc.net.au/news/2026-12-16/afp-online-reporting-tool-taken-down-over-cyber-crime-fears/107508946  https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080  https://www.insurancejournal.com/news/international/2026/12/16/896067.htm  https://www.pm.gov.au/media/press-conference-miami-usa-0  https://www.yahoo.com/news/world/articles/australia-probes-criminal-links-cyberattacks-001312148.html  Footage: Pixabay contributors; Anthony Albanese portrait by David Foote (AUSPIC/DPS) via Wikimedia Commons; AusSight illustration"
+  },
+  "linkedin": {
+    "post": "Canberra's police can no longer take crime reports online.\n\nOn Wednesday the AFP suspended ACT Policing's online Report a Crime service as a precaution against cyber threats. NSW Police took two portals offline, pausing minor crime reports, police checks, gun permits and sexual assault reporting. Legal Aid NSW was breached via a phishing call, and Origin Energy reported its second incident in a week.\n\nThe Prime Minister will convene national cabinet on AI and cyber security next week.\n\nIf hackers can take police offline, should Canberra set cyber rules for the states?\n\nTell us what you think below.\n\n#AusSight #auspol #CyberSecurity",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: Pixabay contributors; Anthony Albanese portrait by David Foote (AUSPIC/DPS) via Wikimedia Commons; AusSight illustration"
+  },
+  "results_followup_template": "Of {total} votes on our X poll, {yes}% backed national cyber rules for the states, {no}% said states should decide and {shared}% preferred shared standards.",
+  "credits": [
+    "Engin_Akyurt / Pixabay",
+    "Coverr-Free-Footage / Pixabay",
+    "Darioguzben / Pixabay",
+    "jamescheney82 / Pixabay",
+    "u_ugm5y49j1g / Pixabay",
+    "G3Remote / Pixabay",
+    "19168820 / Pixabay",
+    "CreativeCommonsCentral / Pixabay",
+    "Squirrel_photos / Pixabay",
+    "David Foote (AUSPIC/DPS) / Wikimedia Commons (CC BY 4.0)",
+    "AusSight illustration (map)",
+    "Cover still: Engin_Akyurt / Pixabay"
+  ],
+  "sources": [
+    "https://www.itnews.com.au/news/nsw-act-police-take-online-reporting-services-offline-631172",
+    "https://www.abc.net.au/news/2026-12-16/afp-online-reporting-tool-taken-down-over-cyber-crime-fears/107508946",
+    "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080",
+    "https://www.insurancejournal.com/news/international/2026/12/16/896067.htm",
+    "https://www.pm.gov.au/media/press-conference-miami-usa-0",
+    "https://www.yahoo.com/news/world/articles/australia-probes-criminal-links-cyberattacks-001312148.html"
+  ],
+  "warnings": [
+    "LinkedIn poll skipped (political/sensitive); use comments.",
+    "No speaking clips: no licensed video exists of anyone speaking at this week's events; the PM's words are from the pm.gov.au transcript (CC BY), the AFP's from its statement as quoted by iTnews/ABC, and Det Supt Matt Craft's from his comments to ABC News (quote card, no photo or footage of him available).",
+    "Services were offline as at the AFP and NSW Police statements of 16 Dec 2026; some may have been restored by posting time."
+  ],
+  "notes": "SPEAKERS: searched footage.cjs speakers for Albanese and Tony Burke (library, ParlView, Commons, DFAT, UNifeed, NASA, Internet Archive; DVIDS unavailable without key), webcast search for the G20 Miami press conference (only Trump/White House events), ParlView latest. Library clips of Albanese and Burke are from 10 Nov 2026 and were not used under the v6 relevance rule. Used instead: PM excerpt card (pm.gov.au, Press conference – Miami, 15 Dec 2026), AFP statement excerpt card, and a quote card for NSW Police Cybercrime Squad commander Det Supt Matt Craft. Wikimedia Commons searches for NSW Police, AFP/ACT Policing and Origin Energy returned nothing (throttled from the cloud), so no footage of the real police forces or Origin; Pixabay B-roll of laptops, phone calls and an energy network used, plus an AusSight map of Sydney and Canberra. Covers: cover.png and cover-vertical.png (still: Pixabay laptop frame). Video 51.6s, mood tense. Cyber attacks were also covered on 9 and 11 Dec; this video leads with the new development (police and legal aid services hit).",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-17/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-17/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-17/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-17/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-17/video-vertical-1.mp4",
+  "published_at": "2026-12-16T20:14:48.866Z"
+}

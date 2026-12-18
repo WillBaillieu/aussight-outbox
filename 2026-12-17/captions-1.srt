@@ -1,0 +1,111 @@
+1
+00:00:00,100 --> 00:00:01,435
+Canberra's police can no
+
+2
+00:00:01,435 --> 00:00:02,643
+longer take crime reports
+
+3
+00:00:02,643 --> 00:00:03,722
+online.
+
+4
+00:00:03,822 --> 00:00:05,169
+The federal police called
+
+5
+00:00:05,169 --> 00:00:07,731
+it a precaution.
+
+6
+00:00:07,831 --> 00:00:09,816
+NSW Police switched off
+
+7
+00:00:09,816 --> 00:00:12,289
+two portals too.
+
+8
+00:00:12,389 --> 00:00:13,678
+Crime reports,
+
+9
+00:00:13,678 --> 00:00:14,955
+police checks,
+
+10
+00:00:14,955 --> 00:00:16,162
+gun permits,
+
+11
+00:00:16,162 --> 00:00:17,288
+even sexual assault
+
+12
+00:00:17,288 --> 00:00:19,512
+reporting.
+
+13
+00:00:19,612 --> 00:00:21,679
+Legal Aid NSW was breached
+
+14
+00:00:21,679 --> 00:00:23,809
+through a phishing call.
+
+15
+00:00:23,909 --> 00:00:26,127
+NSW's cybercrime chief
+
+16
+00:00:26,127 --> 00:00:28,654
+warned of more disruption.
+
+17
+00:00:28,754 --> 00:00:30,287
+Origin Energy's customer
+
+18
+00:00:30,287 --> 00:00:31,982
+portal was breached,
+
+19
+00:00:31,982 --> 00:00:34,570
+its second incident in a week.
+
+20
+00:00:34,670 --> 00:00:36,075
+Anthony Albanese has
+
+21
+00:00:36,075 --> 00:00:37,259
+called national cabinet
+
+22
+00:00:37,259 --> 00:00:39,233
+for next week.
+
+23
+00:00:39,333 --> 00:00:40,749
+His words,
+
+24
+00:00:40,749 --> 00:00:43,556
+at a press conference in Miami.
+
+25
+00:00:43,656 --> 00:00:45,177
+If hackers can take police
+
+26
+00:00:45,177 --> 00:00:47,499
+offline, should Canberra
+
+27
+00:00:47,499 --> 00:00:48,730
+set cyber rules for the
+
+28
+00:00:48,730 --> 00:00:49,807
+states?

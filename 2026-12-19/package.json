@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-19",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "politics",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "A year after the Bondi attack, the Royal Commission on Antisemitism and Social Cohesion delivers its final report: 74 recommendations, including letting police seek court orders banning protests on public-safety grounds; the government supports all of them in principle, while civil liberties groups say the protest measures curb the right to protest and Opposition Leader Angus Taylor says no recommendation mentions Islamist extremism",
+    "score": 9,
+    "why": "Report handed to the Governor-General about 9:30am AEDT Fri 18 Dec 2026 and published by 10:34am AEDT (ABC live coverage); PM's press conference with Rabbi Ulman, the Attorney-General and Tony Burke began about 11:40am AEDT (ParlView 5227109). About 21 hours old at 6:48am AEDT Sat 19 Dec, the freshest qualifying national story. Australian relevance 10, debate potential high (protest bans vs safety; Coalition critique on Islamist extremism), measurable (74 recommendations, 20,000+ submissions). Speeches +1: the PM, Rabbi Yehoram Ulman, Michelle Rowland and Tony Burke all on camera at this event (ParlView). Other candidates: Nvidia/Lutnick scandal hearings (US, thin Australian angle, ~7); PALM worker housing (~6); no fresh ASX or science story scored 8. Not covered recently in logs/topics.json."
+  },
+  "discussion_question": "Should police be able to ask a court to ban a protest on safety grounds?",
+  "x": {
+    "post": "JUST IN: A year after the Bondi attack, the antisemitism royal commission makes 74 recommendations, including court bans on protests for public safety.\n\nShould police be able to ask a court to ban a protest on safety grounds?\n\n#AusSight #auspol",
+    "poll_question": "Should police be able to ask a court to ban a protest on safety grounds?",
+    "poll_options": [
+      "Yes, for public safety",
+      "No, it curbs protest",
+      "Only in rare cases"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.pm.gov.au/media/press-conference-parliament-house-canberra-18-december-2026 https://www.abc.net.au/news/2026-12-18/albanese-defends-bondi-beach-terror-response-asio-funding/107517590 https://www.sbs.com.au/news/article/antisemitism-royal-commission-findings-recommendations/fdype5o9w  Footage: Parliament of Australia (ParlView); morgangautier / Pixabay; Squirrel_photos / Pixabay"
+  },
+  "linkedin": {
+    "post": "74 recommendations, a year after the Bondi attack.\n\nThe Royal Commission on Antisemitism and Social Cohesion delivered its final report on Friday. It found no reasonable basis to say an intelligence failure allowed the attack. The government supports every recommendation in principle and will respond formally in early 2027.\n\nOne proposal is drawing pushback: letting police seek court orders banning protests on public-safety grounds. Civil liberties groups say it would curb the right to protest. Opposition Leader Angus Taylor says no recommendation mentions Islamist extremism.\n\nShould police be able to ask a court to ban a protest on safety grounds?\n\nTell us what you think below.\n\n#AusSight #auspol",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: Parliament of Australia (ParlView); morgangautier / Pixabay; Squirrel_photos / Pixabay"
+  },
+  "results_followup_template": "AusSight poll: {result_1}% said yes, police should be able to seek a court ban on a protest for public safety, {result_2}% said no and {result_3}% said only in rare cases ({votes} votes).",
+  "credits": [
+    "Parliament of Australia (ParlView): press conference, Parliament House, Fri 18 Dec 2026 (Anthony Albanese, Rabbi Yehoram Ulman, Michelle Rowland, Tony Burke)",
+    "morgangautier / Pixabay (Bondi, Sydney; also the cover still)",
+    "Squirrel_photos / Pixabay (Parliament House, Canberra)"
+  ],
+  "sources": [
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5227109",
+    "https://www.pm.gov.au/media/press-conference-parliament-house-canberra-18-december-2026",
+    "https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996",
+    "https://www.abc.net.au/news/2026-12-18/albanese-defends-bondi-beach-terror-response-asio-funding/107517590",
+    "https://www.sbs.com.au/news/article/antisemitism-royal-commission-findings-recommendations/fdype5o9w",
+    "https://www.sbs.com.au/news/live-blog/antisemitism-royal-commission-report-live-updates/xzo7mvyoc",
+    "https://au.news.yahoo.com/missed-opportunity-activists-mixed-probe-070606666.html",
+    "https://www.jwire.com.au/albanese-backs-royal-commission-report/"
+  ],
+  "warnings": [
+    "LinkedIn poll skipped (political/sensitive); use comments.",
+    "Sensitive story (the Bondi terror attack and antisemitism): sombre tone. Keep replies and comments moderation neutral.",
+    "Death toll left out on purpose: the PM said 16 people were killed; other reports say 15. The posts and video give no number.",
+    "Report length differs between outlets (SBS: 1,025 pages; ABC: 399 pages); not used. Witness numbers differ slightly ('more than 340' SBS/ABC, 'nearly 350' the Attorney-General); the posts do not state them."
+  ],
+  "notes": "Video 53.7s, sombre mood, new score (cello solo). Cover: Bondi still (morgangautier / Pixabay), headline 'Bondi royal commission reports. Should courts ban protests?', number 74. SPEAKERS: two speaking clips from this event, both ParlView 5227109 (PM's press conference, Parliament House, Fri 18 Dec 2026): Anthony Albanese ('The government supports in principle all of Commissioner Bell's recommendations.') and Rabbi Yehoram Ulman of Chabad Bondi ('The ultimate measure of this Commission's success will not be what it says, but what changes because of what it says.'). Tony Burke and Michelle Rowland appear (muted) with name supers. Angus Taylor's and the Human Rights Commission's (Hugh de Kretser) words exist only in reports, so they are on excerpt cards (sourced to ABC News and SBS News). Searched as well: footage.cjs speakers 'virginia bell' (nothing usable), ParlView search; Wikimedia Commons was throttled and returned nothing for Sydney protest footage, so no protest footage is shown. Two evidence cards (the report's scale and Taylor's quote) use a plain navy background because ParlView footage can't sit blurred behind a card and no other literal clip existed. Footage line must read 'Footage: Parliament of Australia (ParlView)'.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-19/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-19/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-19/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-19/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-19/video-vertical-1.mp4",
+  "published_at": "2026-12-18T20:20:27.559Z"
+}

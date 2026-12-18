@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-15",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "politics",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "The NACC makes four findings of serious corrupt conduct against former aged care pricing commissioner John Dicer over a $77,000 contract and a director's job for a close associate; a brief goes to prosecutors",
+    "score": 8,
+    "why": "Published by the NACC Mon 14 Dec 2026 (SMH first reported 10:50am AEDT; ABC 4:42pm AEDT), about 20 hours before this run. Australian relevance 2.5 (federal integrity, taxpayer money, the NACC's credibility), debate 2 (nepotism and single-person decisions in the public service), measurable 2 ($77,000 contract, ~$147,000 job, four findings, CDPP brief), timeliness 1.5. A new topic: the last three videos were polls, the airport fire cover and MYEFO."
+  },
+  "discussion_question": "Should every senior hire and contract need a second sign-off, even if it adds red tape?",
+  "x": {
+    "post": "JUST IN: The NACC finds ex-aged care pricing commissioner John Dicer engaged in serious corrupt conduct over a $77,000 contract and a job for a close associate.\n\nShould every senior hire and contract need a second sign-off, even if it adds red tape?\n\n#AusSight #auspol",
+    "poll_question": "Should every senior hire and contract need a second sign-off, even if it adds red tape?",
+    "poll_options": [
+      "Yes, every time",
+      "Only for big ones",
+      "No, too much red tape"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.abc.net.au/news/2026-12-14/former-agency-boss-john-dicer-accused-of-corrupt-conduct/107498136 https://www.nacc.gov.au/news-and-media/corrupt-conduct-agency-head-recruitment-procurement-nacc-finds  Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "linkedin": {
+    "post": "Four findings of serious corrupt conduct against one former agency head.\n\nThe National Anti-Corruption Commission says former aged care pricing commissioner John Dicer engaged a close associate on a $77,000 contract without proper process, then appointed her to a director's role paid about $147,000 a year without competitive hiring. Dicer says he chose her on trust and her past work; she denies trying to mislead NBN Co investigators. A brief goes to prosecutors. A finding is not a conviction.\n\nShould every senior hire and contract need a second sign-off, even if it adds red tape?\n\nTell us what you think below.\n\n#AusSight #auspol",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "results_followup_template": "{percent_top}% of {total} voters chose \"{top_option}\" on whether every senior public service hire and contract should need a second sign-off after the NACC's Dicer findings.",
+  "credits": [
+    "Parliament of Australia (ParlView): Joint Committee on the National Anti-Corruption Commission, 18 Sep 2026 (Kylie Kilgour, Kate Thwaites)",
+    "Squirrel_photos / Pixabay (Parliament House, also the cover still)",
+    "Amorn_mimi / Pixabay (2 clips)",
+    "Roque_dg / Pixabay",
+    "tolomedia43 / Pixabay",
+    "MuhammadAhmad10 / Pixabay",
+    "mycuppatea / Pixabay",
+    "Mohamed_hassan / Pixabay",
+    "tommyvideo / Pixabay",
+    "AusSight closing sting"
+  ],
+  "sources": [
+    "https://www.abc.net.au/news/2026-12-14/former-agency-boss-john-dicer-accused-of-corrupt-conduct/107498136",
+    "https://www.nacc.gov.au/news-and-media/corrupt-conduct-agency-head-recruitment-procurement-nacc-finds",
+    "https://www.nacc.gov.au/sites/default/files/documents/2026-12/Operation%20Aubrey%20-%20investigation%20report.pdf",
+    "https://themandarin.com.au/328654-former-agency-head-referred-for-criminal-corruption-charges",
+    "https://hellocare.com.au/former-aged-care-pricing-watchdog-found-to-have-engaged-in-serious-corruption/",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/4947198",
+    "https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/National_Anti-Corruption_Commission/Committee_Membership"
+  ],
+  "warnings": [
+    "LinkedIn poll skipped (political/sensitive); use comments.",
+    "NACC findings are not findings of criminal guilt; no charges have been laid. Keep that line in any reply or follow-up.",
+    "The nacc.gov.au site could not be reached from this run; facts were verified against ABC News, the SMH, The Mandarin and HelloCare reporting of the report.",
+    "Kilgour's referral figures in the video (8,326 referrals) are as at 31 Aug 2026, from the 18 Sep 2026 committee hearing, not new figures.",
+    "Video runs 57.6s, above the 55s target but under the 60s maximum.",
+    "No sound effects in this video: the ElevenLabs key lacks the Sound Effects permission."
+  ],
+  "notes": "Story choice: the NACC's Operation Aubrey findings (8/10). Also considered: Albanese's G20 push for frontier AI model access (9/10) — skipped because the 11 Dec video previewed the same Miami meeting and asked the same question; Woolworths' $180m cyber sales hit (8/10) — skipped as the fourth Woolworths/cyber video in 11 days; CSIRO tick-allergy hotspots (7/10). Video: two speaking clips from ParlView, Acting NACC Commissioner Kylie Kilgour (on-screen ParlView super) and committee chair Kate Thwaites (identified as the presiding chair; she opens the hearing and welcomes witnesses from the chair's seat), both from the Joint Committee on the NACC hearing of 18 Sep 2026; both clips kept in the library. No genuine licensed photo or footage of John Dicer exists (only a LinkedIn photo), so he is not shown; the associate is not named in the video. The $46,000 loan figure (HelloCare) was left out as single-source; the video says only that Dicer and his wife lent her money for property. Excerpt card quotes Kilgour's statement word for word. Cover: Parliament House still (Pixabay), number '4' (findings), files cover.png and cover-vertical.png. Footage line for posts: 'Footage: Parliament of Australia (ParlView); Pixabay'.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-15/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-15/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-15/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-15/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-15/video-vertical-1.mp4",
+  "published_at": "2026-12-14T20:58:04.003Z"
+}
