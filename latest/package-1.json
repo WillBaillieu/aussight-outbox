@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-26",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "tech-ai",
+  "political_or_sensitive": false,
+  "story": {
+    "headline": "An Amsterdam court bans sales of Meta's camera glasses in the Netherlands, effective immediately, with a €100,000-a-day penalty (up to €10m) from 18 January 2027 if Meta does not comply; Meta will appeal. In Australia, Kmart's $89 camera glasses sold out in under a week before being pulled amid an OAIC probe, while Meta's glasses remain on sale",
+    "score": 8,
+    "why": "Ruling published 12:00 CET Thu 24 Dec 2026 (10pm AEDT 24 Dec) by the Rechtbank Amsterdam; Engadget 12:44 UTC and TechCrunch 13:45 UTC 24 Dec; follow-up coverage through 25 Dec (Journal Arta 15:16 UTC). About 33 hours old at the 6:48am AEDT run, inside the 48-hour scan; no fresher candidate scored as high on a quiet Boxing Day. Australian relevance 2/3 (Meta's glasses on sale here; OAIC questioned Meta, Google and Kmart from 12 Aug; Kmart's $89 Anko glasses sold out then pulled in Oct; Privacy Act does not cover individuals), debate 3/3 (ban the product vs hold wearers responsible, Meta's own argument), measurable 2/2 (€100k/day, €10m cap, 18 Jan 2027), timeliness 1/2. Speeches check: no speaking clip of anyone in the story exists in the library, ParlView, DFAT, UNifeed, NASA, webcasts, Archive (Commons was throttled, HTTP 429), so no +1. Other candidates: NSW Christmas Day storm (22,000 without power, 1,200+ SES jobs, 9 flood rescues; ABC 6:24pm 25 Dec) 7 - low debate potential, no footage of the event; Ukraine-Russia Christmas truce violations (25 Dec) 6 - thin Australian angle; MRead MineReader landmine detector (ABC 6am 26 Dec) 6 - a feature on technology reported since 2023, no new development; Cyanergy collapse referred to AFP (ABC 5:30am 25 Dec) 6."
+  },
+  "discussion_question": "Should Australia ban camera glasses like the Dutch, or make wearers answer for misuse?",
+  "x": {
+    "post": "JUST IN: A Dutch court has banned sales of Meta's camera glasses, with a €100,000-a-day penalty if Meta keeps selling. Meta will appeal.\n\nShould Australia ban camera glasses like the Dutch, or make wearers answer for misuse?\n\n#AusSight #AI",
+    "poll_question": "Should Australia ban camera glasses like the Dutch, or make wearers answer for misuse?",
+    "poll_options": [
+      "Ban them",
+      "Make wearers liable",
+      "Tougher privacy law"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/ https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/ https://www.oaic.gov.au/news/media-centre/oaic-opens-investigation-into-maker-of-heycyan-smart-glasses-phone-app https://www.oaic.gov.au/news/blog/surveillance-wearables-are-we-through-the-looking-glasses  Footage: Pixabay; AusSight illustration"
+  },
+  "linkedin": {
+    "post": "€100,000 a day. That is the penalty an Amsterdam court has set if Meta keeps selling its camera glasses in the Netherlands, from 18 January, up to €10 million. The court found the glasses make covert filming easy and their recording light too weak to notice. Meta says the court got it wrong and will appeal.\n\nIn Australia, Kmart's $89 camera glasses sold out in under a week and were pulled in October amid a privacy probe. Meta's are still on sale. The Privacy Commissioner notes the Privacy Act does not cover individuals.\n\nShould Australia ban camera glasses like the Dutch, or make wearers answer for misuse?\n\nTell us what you think below.\n\n#AusSight #AI #privacy",
+    "poll_question": "Should Australia ban camera glasses like the Dutch, or make wearers answer for misuse?",
+    "poll_options": [
+      "Ban them",
+      "Make wearers liable",
+      "Tougher privacy law"
+    ],
+    "poll_duration_days": 3,
+    "footage_line": "Footage: Pixabay; AusSight illustration"
+  },
+  "results_followup_template": "On {platform}, {result_pct}% of {votes} voters chose \"{top_option}\" when asked whether Australia should ban camera glasses like the Dutch or make wearers answer for misuse.",
+  "credits": [
+    "Tbabai / Pixabay (https://pixabay.com/videos/id-213096/)",
+    "zephylwer0 / Pixabay (https://pixabay.com/videos/id-180708/)",
+    "Prettysleepy / Pixabay (https://pixabay.com/videos/id-83844/)",
+    "AusSight illustration (own)",
+    "AlexKopeykin / Pixabay (https://pixabay.com/videos/id-39839/)",
+    "Yoniteck / Pixabay (https://pixabay.com/videos/id-6590/)",
+    "Eartvideos / Pixabay (https://pixabay.com/videos/id-116612/)",
+    "klimkin / Pixabay (https://pixabay.com/videos/id-23796/)",
+    "SydneyRider / Pixabay (https://pixabay.com/videos/id-180574/)",
+    "Hassas_Arts / Pixabay (https://pixabay.com/videos/id-57128/)",
+    "Coverr-Free-Footage / Pixabay (https://pixabay.com/videos/id-999/)",
+    "SYG_Anime / Pixabay (https://pixabay.com/videos/id-83863/)",
+    "LeeMurfittDesigns / Pixabay (https://pixabay.com/videos/id-1887/)",
+    "morgangautier / Pixabay (https://pixabay.com/videos/id-88275/)",
+    "AusSight (own)",
+    "Cover still: Tbabai / Pixabay (https://pixabay.com/videos/id-213096/)"
+  ],
+  "sources": [
+    "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+    "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+    "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+    "https://www.oaic.gov.au/news/media-centre/oaic-opens-investigation-into-maker-of-heycyan-smart-glasses-phone-app",
+    "https://www.oaic.gov.au/news/blog/surveillance-wearables-are-we-through-the-looking-glasses",
+    "https://www.claytonutz.com/insights/2026/august/widespread-wearables-what-the-89-kmart-smart-glasses-mean-for-your-organisation",
+    "https://insideretail.com.au/sectors/electronics-appliances/kmart-removes-89-smart-glasses-from-sale-amid-privacy-probe-202610",
+    "https://www.meta.com/au/ai-glasses/wayfarer/"
+  ],
+  "warnings": [
+    "SPEAKER: no speaking clips in this video. Nobody in the story has been filmed speaking about it in a source we may reuse; their words are shown on two excerpt cards instead (Meta's statement of 24 Dec 2026 and Privacy Commissioner Carly Kind's OAIC blog of 7 Aug 2026).",
+    "The ruling is an interim (kort geding) decision; the parties can still take the case to full proceedings, and Meta says it will appeal. The claims against Luxottica were rejected.",
+    "The €100,000-a-day penalty starts on 18 January 2027 and is capped at €10 million (Rechtbank Amsterdam).",
+    "'Sold out in under a week' for Kmart's $89 Anko glasses is from Clayton Utz (14 Aug 2026); 'pulled from Kmart's website' is from Inside Retail (8 Oct 2026), which had no Kmart comment.",
+    "The Kind quote is from the OAIC blog of 7 Aug 2026, not a reaction to the Dutch ruling. 'Meta's glasses are still on sale here' is based on meta.com/au product pages, checked 26 Dec 2026.",
+    "Video runs 55.7 s, just over the 40–55 s target (60 s maximum)."
+  ],
+  "notes": "SPEAKERS: searched footage.cjs speakers for 'carly kind' and 'landmine clearance' (library, ParlView, Commons, NASA, webcast, Archive, DFAT, UNifeed; DVIDS needs a key), parlview search 'privacy' and 'information commissioner', webcast searches; no on-camera remarks about this story by Meta, the Dutch groups or the OAIC. The library's Antigone Davis (Meta) ParlView clip is about the under-16 ban, so it was not used (v6: speeches must be about this story). Two excerpt cards stand in: Meta's statement and Carly Kind's words. Wikimedia Commons was throttled (HTTP 429), so there are no Commons photos of the glasses, the court or Carly Kind; Pixabay has no footage of camera glasses, so the video uses Amsterdam, street and shopping-centre B-roll, plus an AusSight diagram of generic glasses (camera and recording light). Cover: cover.png and cover-vertical.png, from a frame of the Amsterdam canal clip (Tbabai / Pixabay); there is no face-led cover because no licensed photo of a person in the story was available. Music: new track, mood tense. Narration: ElevenLabs.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-26/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-26/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-26/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-26/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-26/video-vertical-1.mp4",
+  "published_at": "2026-12-25T20:27:15.511Z"
+}

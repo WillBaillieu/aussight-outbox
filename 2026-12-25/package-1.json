@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-25",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "politics",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "A US trade panel recommends a four-year tariff ladder on imported lamb: 12.5% on the first 77,000 tonnes, then 22% and 30%, with Australia given 73% of the low-tariff quota; the meat industry urges Albanese to call Trump, who decides by mid-March, on a trade worth $1.67bn last year",
+    "score": 8,
+    "why": "Freshest qualifying story on a quiet Christmas Day: the USITC published its remedy recommendation on 23 Dec 2026 (US time; release 26-182), reported by the ABC at 1:12pm AEDT Thu 24 Dec and by AAP and Sheep Central the same day, under 18 hours old at 6:48am AEDT 25 Dec. Australian relevance 3/3 ($1.67bn export trade, farmers and processors), debate 2 (should the PM lobby Trump directly vs let officials handle it), measurable 2 (tariff bands, 73% quota share, two-thirds unaffected), timeliness 1. Speeches: none on camera about this in the last few days (no +1); ministers' and industry words exist only in writing. Not covered before (logs/topics.json). Runners-up: MatchWorks cyber attack on 25,000 clients (7, sixth cyber story in nine days), Dutch court ban on Meta glasses (6, no Australian angle), $2bn NSW wind farm approval (6), Tasmanian coast tragedy (sensitive, no debate angle)."
+  },
+  "discussion_question": "If two-thirds of our lamb escapes the higher tariff, should Albanese still call Trump?",
+  "x": {
+    "post": "JUST IN: A US trade panel wants higher tariffs on Australian lamb above a quota, with Trump to decide by mid-March. Australia sold $1.67bn of lamb to the US last year.\n\nIf two-thirds of our lamb escapes the higher tariff, should Albanese still call Trump?\n\n#AusSight #auspol",
+    "poll_question": "If two-thirds of our lamb escapes the higher tariff, should Albanese still call Trump?",
+    "poll_options": [
+      "Yes, call Trump now",
+      "No, leave it to officials",
+      "Wait for his decision"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.usitc.gov/press_room/news_release/2026/er1223_69710.htm https://www.abc.net.au/news/2026-12-24/us-trade-panel-recommends-increasing-tariffs-on-australian-lamb/107534178 https://sheepcentral.com/peak-industry-bodies-seek-pm-action-us-lamb-tariff-proposal  Footage: Pixabay; Wikimedia Commons (AUSPIC/DPS; Daniel Torok); AusSight illustration"
+  },
+  "linkedin": {
+    "post": "$1.67 billion of Australian lamb went to the US last year. Now a US trade panel wants a tariff ladder on it.\n\nThe US International Trade Commission recommends keeping 12.5% on the first 77,000 tonnes, then 22% and 30% at higher volumes. Australia would get 73% of the low-tariff quota; industry groups say two-thirds of the trade would stay at today's rate.\n\nThe meat industry wants the PM to call Trump before he decides, expected by mid-March. Trade Minister Don Farrell says Canberra has worked closely with industry.\n\nIf two-thirds of our lamb escapes the higher tariff, should Albanese still call Trump?\n\nTell us what you think below.\n\n#AusSight #auspol #trade",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: Pixabay; Wikimedia Commons (AUSPIC/DPS; Daniel Torok); AusSight illustration"
+  },
+  "results_followup_template": "On X, {result_pct}% of {votes} voters said {top_option} when asked whether Albanese should still call Trump over the proposed US lamb tariffs.",
+  "credits": [
+    "zimbabwerhodesia / Pixabay (https://pixabay.com/videos/id-24210/)",
+    "useche360 / Pixabay (https://pixabay.com/videos/id-228200/)",
+    "thenickmurphy / Pixabay (https://pixabay.com/videos/id-32052/)",
+    "MLTD / Pixabay (https://pixabay.com/videos/id-141044/)",
+    "Matthias_Groeneveld / Pixabay (https://pixabay.com/videos/id-116943/)",
+    "AusSight illustration (own)",
+    "egemen_izmirli / Pixabay (https://pixabay.com/videos/id-145897/)",
+    "Jari-Lobo / Pixabay (https://pixabay.com/videos/id-154677/)",
+    "David Foote (AUSPIC/DPS) / Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Anthony_Albanese_Portrait_2022.jpg)",
+    "Daniel Torok / Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg)",
+    "newarta / Pixabay (https://pixabay.com/videos/id-35996/)",
+    "TPMotion / Pixabay (https://pixabay.com/videos/id-79910/)",
+    "AusSight (own)",
+    "JuliusH / Pixabay (https://pixabay.com/videos/id-79168/)"
+  ],
+  "sources": [
+    "https://www.usitc.gov/press_room/news_release/2026/er1223_69710.htm",
+    "https://www.abc.net.au/news/2026-12-24/us-trade-panel-recommends-increasing-tariffs-on-australian-lamb/107534178",
+    "https://sheepcentral.com/peak-industry-bodies-seek-pm-action-us-lamb-tariff-proposal",
+    "https://au.news.yahoo.com/aussie-staple-possible-next-target-034441579.html",
+    "https://www.beefcentral.com/trade/us-tariff-decision-next-week-could-have-profound-impact-on-aussie-lambs-fortunes-in-2027/"
+  ],
+  "warnings": [
+    "LinkedIn poll skipped (political/sensitive); use comments.",
+    "Single-figure check: the $1.67bn is Meat & Livestock Australia's 2025 figure for Australian lamb exports to the US (via Sheep Central); the ABC describes the same $1.67bn as lamb and mutton.",
+    "'Two-thirds of the trade stays at 12.5%' is the estimate of the Australian Meat Industry Council and Sheep Producers Australia, not the USITC.",
+    "Tonnes are converted from the USITC's pounds (170m lb ≈ 77,000 t; 251.25m lb ≈ 114,000 t). Thresholds rise 1% a year.",
+    "The 'mid-March' decision date is reported by Beef Central and Sheep Central (report to the President by 11 Jan 2027); it is a recommendation, not yet a US decision.",
+    "SPEAKER: no speaking clips; two excerpt cards carry the people's own written words (see notes)."
+  ],
+  "notes": "Christmas Day run. SPEAKERS: no one has been filmed speaking about this recommendation yet; searched the standing library, ParlView (search 'lamb', 'tariffs', 'Farrell', latest 14 days: only the 17-18 Dec Burke and Albanese press conferences, not on lamb), DFAT (Farrell items 2022-2024 only), UNifeed, White House webcasts ('lamb tariffs': nothing), NASA, Internet Archive, Commons (timed out), DVIDS (no key). The two people's words are on excerpt cards: Tim Ryan (AMIC CEO, via Sheep Central 23 Dec) and Don Farrell (Trade Minister, via AAP 24 Dec); Trump appears in his official portrait, Albanese's official portrait sits behind the Ryan excerpt. Analyst Simon Quilty (Global Agritrends, ABC) is the 'one analyst' who expects US consumers to pay most of the extra cost. The X post uses #auspol; the story is trade policy with a political question. Cover: cover.png and cover-vertical.png, a frame of a Pixabay sheep clip (JuliusH), no person in frame because the story's subject is the lamb trade. Music: newly composed, tense strings ostinato. Footage line for posts: Footage: Pixabay; Wikimedia Commons (AUSPIC/DPS; Daniel Torok); AusSight illustration.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-25/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-25/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-25/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-25/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-25/video-vertical-1.mp4",
+  "published_at": "2026-12-24T20:21:06.189Z"
+}

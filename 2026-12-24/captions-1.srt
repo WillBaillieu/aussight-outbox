@@ -1,0 +1,143 @@
+1
+00:00:00,100 --> 00:00:01,191
+Australia's company
+
+2
+00:00:01,191 --> 00:00:02,944
+register has gone dark
+
+3
+00:00:02,944 --> 00:00:03,804
+until the fourth of
+
+4
+00:00:03,804 --> 00:00:05,028
+January.
+
+5
+00:00:05,128 --> 00:00:06,405
+The tax office and
+
+6
+00:00:06,405 --> 00:00:07,671
+Treasury have switched
+
+7
+00:00:07,671 --> 00:00:09,456
+services off too.
+
+8
+00:00:09,556 --> 00:00:10,601
+The head of the Signals
+
+9
+00:00:10,601 --> 00:00:12,075
+Directorate says it is
+
+10
+00:00:12,075 --> 00:00:13,831
+deliberate.
+
+11
+00:00:13,931 --> 00:00:15,452
+At least sixty Australian
+
+12
+00:00:15,452 --> 00:00:16,764
+organisations have been
+
+13
+00:00:16,764 --> 00:00:19,982
+targeted in recent weeks.
+
+14
+00:00:20,082 --> 00:00:21,847
+Cyber reports since July
+
+15
+00:00:21,847 --> 00:00:23,205
+are up seventy per cent
+
+16
+00:00:23,205 --> 00:00:24,592
+on last year.
+
+17
+00:00:24,792 --> 00:00:26,272
+“I haven't hesitated to,”
+
+18
+00:00:26,272 --> 00:00:27,612
+“to call out ARTEX as”
+
+19
+00:00:27,612 --> 00:00:28,732
+“the, as the principal”
+
+20
+00:00:28,732 --> 00:00:29,672
+“vector that we-we're”
+
+21
+00:00:29,672 --> 00:00:30,672
+“dealing with here.”
+
+22
+00:00:30,922 --> 00:00:32,571
+Developed in China,
+
+23
+00:00:32,571 --> 00:00:34,370
+ARTEX was posted online in
+
+24
+00:00:34,370 --> 00:00:35,659
+July and pulled in
+
+25
+00:00:35,659 --> 00:00:36,791
+October.
+
+26
+00:00:36,991 --> 00:00:38,251
+“The challenge with ARTEX”
+
+27
+00:00:38,251 --> 00:00:39,031
+“was it was put out”
+
+28
+00:00:39,031 --> 00:00:40,731
+“there without those”
+
+29
+00:00:40,731 --> 00:00:41,691
+“guardrails.”
+
+30
+00:00:41,941 --> 00:00:43,044
+Until then,
+
+31
+00:00:43,044 --> 00:00:44,217
+no one can register a
+
+32
+00:00:44,217 --> 00:00:46,556
+new company or business name.
+
+33
+00:00:46,656 --> 00:00:47,794
+Services off for
+
+34
+00:00:47,794 --> 00:00:48,688
+Christmas:
+
+35
+00:00:48,688 --> 00:00:49,930
+smart caution,
+
+36
+00:00:49,930 --> 00:00:51,739
+or a sign we're losing?

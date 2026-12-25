@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-26",
+  "packages": [
+    {
+      "slot": 1,
+      "status": "ready",
+      "headline": "An Amsterdam court bans sales of Meta's camera glasses in the Netherlands, effective immediately, with a €100,000-a-day penalty (up to €10m) from 18 January 2027 if Meta does not comply; Meta will appeal. In Australia, Kmart's $89 camera glasses sold out in under a week before being pulled amid an OAIC probe, while Meta's glasses remain on sale",
+      "requested": null,
+      "package_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/latest/package-1.json",
+      "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-26/video-1.mp4",
+      "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-26/video-vertical-1.mp4",
+      "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-26/cover-1.png",
+      "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-26/cover-vertical-1.png",
+      "published_at": "2026-12-25T20:27:15.511Z"
+    }
+  ]
+}

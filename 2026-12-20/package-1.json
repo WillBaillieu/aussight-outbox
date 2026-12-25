@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-20",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "politics",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "Home Affairs FOI documents show Australia has spent more than $4.5 billion on offshore processing in Naoero (formerly Nauru) over ten years; in 2024-25 the bill was $371.5 million for an average of 99 people, about $3.7 million each by the ABC's count, as the Greens say there has been zero public oversight",
+    "score": 8,
+    "why": "Published 5:00am AEDT Sun 20 Dec 2026 by ABC News (FOI documents from Home Affairs), under 2 hours before this run (+1 timeliness). Relevance 2/3 (taxpayer spending, border policy), debate 3/3 (cost vs deterrence), measurable 2/2 (primary FOI table verified), timeliness 2/2. Other candidates: pre-Christmas heatwave (ABC, 5am Sat 19 Dec; 7/10, lower debate potential, >24h old), William Tyrrell coronial findings (due Mon 21 Dec, not yet out), Mistral/OpenAI model releases (no real Australian angle). Speeches check: no speaking clip of Shoebridge, Karapanagiotidis or the minister on this issue in the last few days (library, ParlView title search, ParlView latest 10 days, DFAT, UNifeed, NASA, Internet Archive, webcast all empty; Commons throttled); their words today exist only in writing, so they appear on excerpt cards. No recent topic overlap in logs/topics.json."
+  },
+  "discussion_question": "Is $3.7 million a person worth paying to deter boat journeys?",
+  "x": {
+    "post": "JUST IN: FOI documents show Australia spent more than $4.5bn on offshore processing in Naoero (formerly Nauru) over 10 years. In 2024-25: $371.5m for 99 people on average.\n\nIs $3.7 million a person worth paying to deter boat journeys?\n\n#AusSight #auspol",
+    "poll_question": "Is $3.7 million a person worth paying to deter boat journeys?",
+    "poll_options": [
+      "Yes, it deters boats",
+      "No, too costly",
+      "Need full accounts first"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.abc.net.au/news/2026-12-20/naoero-offshore-detention-payments/107517892 https://www.homeaffairs.gov.au/foi/files/2026/fa-260801163-document-released.PDF https://www.homeaffairs.gov.au/reports-and-pubs/PDFs/ag-response-slca-offshore-processing-resettlement-arrangements.pdf  Footage: Parliament of Australia (ParlView); olexlia / Pixabay; David_Peterson / Pixabay; Squirrel_photos / Pixabay; AusSight illustrations"
+  },
+  "linkedin": {
+    "post": "About $3.7 million per person, in one year.\n\nHome Affairs documents released to the ABC under FOI show Australia spent more than $4.5 billion on regional processing in Naoero (formerly Nauru) over ten years. In 2024-25 the bill was $371.5 million, for an average of 99 people.\n\nGreens leader David Shoebridge says there has been \"zero public oversight\". The Asylum Seeker Resource Centre calls it a \"cash cow\". The government says offshore processing deters dangerous boat journeys.\n\nIs $3.7 million a person worth paying to deter boat journeys?\n\nTell us what you think below.\n\n#AusSight #auspol",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: Parliament of Australia (ParlView); olexlia / Pixabay; David_Peterson / Pixabay; Squirrel_photos / Pixabay; AusSight illustrations"
+  },
+  "results_followup_template": "AusSight poll: {result_1}% said yes, it deters boats, {result_2}% said no, it is too costly, and {result_3}% want full accounts first ({votes} votes).",
+  "credits": [
+    "olexlia / Pixabay (Naoero flag video)",
+    "David_Peterson / Pixabay (Naoero flag mural photo)",
+    "Squirrel_photos / Pixabay (Parliament House, Canberra; also the cover still)",
+    "Parliament of Australia (ParlView): Tony Burke and Anthony Albanese, press conference, Parliament House, 10 Nov 2026 (file footage, no audio used)",
+    "AusSight illustrations (map; FOI document explainer)",
+    "AusSight closing sting"
+  ],
+  "sources": [
+    "https://www.abc.net.au/news/2026-12-20/naoero-offshore-detention-payments/107517892",
+    "https://www.homeaffairs.gov.au/foi/files/2026/fa-260801163-document-released.PDF",
+    "https://www.homeaffairs.gov.au/reports-and-pubs/PDFs/ag-response-slca-offshore-processing-resettlement-arrangements.pdf",
+    "https://www.aljazeera.com/news/2026/7/31/pacific-island-nation-nauru-officially-changes-name-to-naoero",
+    "https://thenightly.com.au/politics/greens-elect-david-shoebridge-a-new-party-leader-after-larissa-waters-steps-down-c-22946254"
+  ],
+  "warnings": [
+    "LinkedIn poll skipped (political/sensitive); use comments.",
+    "Single-source figure: the $3.7 million per person is the ABC's rough average ($371.5m in 2024-25 divided by an average of 99 people). The $371.5m and the ten-year total (sums to $4,514.8m, 2016-17 to 31 March 2026) are verified against the Home Affairs FOI table; the 99 and 1,141 headcounts come from Home Affairs data as reported by the ABC and were not independently checked.",
+    "Quotes from David Shoebridge and Kon Karapanagiotidis are as published by the ABC on 20 Dec 2026 (statements to the ABC); not checked against a second source.",
+    "Home Affairs had not responded to the ABC at publication. The government's position in the video and posts is from its October 2026 response to the Senate inquiry into offshore processing ('instrumental in reducing dangerous irregular maritime ventures to Australia'), not a new statement.",
+    "SPEAKER: no speaking clips in the video (see SPEAKERS line in notes). Burke and Albanese appear in muted file footage from a 10 Nov 2026 press conference, labelled 'File footage, Nov 2026'; they are not saying anything about Naoero in it."
+  ],
+  "notes": "Covers: out/2026-12-20-naoero-offshore-cost-per-person/cover.png and cover-vertical.png (Parliament House still, Squirrel_photos / Pixabay; number $3.7M). The FOI explainer is an AusSight illustration labelled 'illustration, not the document'. Left out: the ABC's $830 million direct-payments figure and the $175 million hosting fee (cut for length, not disputed). SPEAKERS: searched the standing library, ParlView (title search 'nauru', 'offshore processing', 'legal and constitutional', latest 10 days and Senate 30 days), DFAT ('nauru', 'naoero', 'adeang'), UNifeed, NASA, Internet Archive and US webcasts via footage.cjs speakers 'david shoebridge'; Wikimedia Commons was throttled/unavailable all run (no photo of Shoebridge or Karapanagiotidis, no Nauru footage). No one was on camera about these figures in the last few days, so Shoebridge's and Karapanagiotidis's words today are on excerpt cards. Music: tense, composed for this video.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-20/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-20/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-20/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-20/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-20/video-vertical-1.mp4",
+  "published_at": "2026-12-19T20:45:07.002Z"
+}

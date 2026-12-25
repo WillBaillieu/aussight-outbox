@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-22",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "finance-innovation",
+  "political_or_sensitive": false,
+  "story": {
+    "headline": "Canberra delays the Scams Prevention Framework's tougher obligations for banks, telcos and digital platforms by three months, from 31 March to 1 July 2027, citing the 'challenging cyber environment and recent events'; consumer groups say they were blindsided",
+    "score": 8,
+    "why": "Treasury release published 9:21am AEDT Mon 21 Dec 2026 (republished by The National Tribune); ABC News report 2:07pm AEDT Mon 21 Dec; iTnews 3:48pm AEDT; ABC follow-up 5:00am AEDT Tue 22 Dec. About 21 hours old at the 6:48am AEDT run. Relevance 3/3 (every bank, telco and digital-platform customer; Australians reported $2.18bn in scam losses in 2025 per the ACCC), debate 2/3 (industry readiness and cyber risk vs consumer exposure), measurable 2/2 (dates, losses, $3,000 refund threshold), timeliness 1/2 (inside 24h, not inside 12h). Speeches: footage.cjs speakers for Daniel Mulino, Stephanie Tonkin, Kevin Hogan and 'scams prevention framework', plus ParlView searches for 'Mulino' and 'scams', found no on-camera clip (no +1). Other candidates: national cabinet on cyber attacks today and the Home Affairs breach (ABC 5am Tue; 7/10, the sixth cyber-wave story in two weeks and the meeting has not happened yet); US House vote on chip export controls (7/10, thin Australian angle); CSIRO/BoM State of the Climate (15 Dec, too old); SA and Victorian fire danger and heatwave (weather warnings, no event yet)."
+  },
+  "discussion_question": "Should scam rules wait three months so industry gets them right, or start in March?",
+  "x": {
+    "post": "JUST IN: Canberra delays tough new scam rules for banks, telcos and digital platforms by three months, to 1 July 2027. Consumer groups say they were blindsided.\n\nShould scam rules wait three months so industry gets them right, or start in March?\n\n#AusSight #ausbiz",
+    "poll_question": "Should scam rules wait three months so industry gets them right, or start in March?",
+    "poll_options": [
+      "Wait and get it right",
+      "Start in March"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.nationaltribune.com.au/new-obligations-for-industry-under-scams-prevention-framework https://www.abc.net.au/news/2026-12-21/consumer-groups-blindsided-government-scam-obligation-delay/107523528 https://www.accc.gov.au/media-release/continued-action-critical-to-combat-fraud-as-annual-scam-losses-exceed-2-billion  Footage: Pixabay contributors"
+  },
+  "linkedin": {
+    "post": "Australians reported losing $2.18 billion to scams in 2025.\n\nOn Monday the government pushed back tougher obligations for banks, telcos and digital platforms to prevent, detect and disrupt scams, from 31 March to 1 July 2027. Treasury cited the \"challenging cyber environment and recent events\" and called it a responsible and pragmatic decision. The telco industry body says it still faces a substantial task.\n\nConsumer groups say they were blindsided; the Opposition says every delay leaves Australians waiting.\n\nShould scam rules wait three months so industry gets them right, or start in March?\n\nTell us what you think below.\n\n#AusSight #ausbiz #scams",
+    "poll_question": "Should scam rules wait three months so industry gets them right, or start in March?",
+    "poll_options": [
+      "Wait and get it right",
+      "Start in March"
+    ],
+    "poll_duration_days": 3,
+    "footage_line": "Footage: Pixabay contributors"
+  },
+  "results_followup_template": "AusSight poll on the scam rules delay: {result_1}% said wait and get it right, {result_2}% said start in March ({votes} votes).",
+  "credits": [
+    "VirtualZero / Pixabay (incoming call; also the cover still)",
+    "Pezibear / Pixabay (woman reading phone)",
+    "PhotoDhaba / Pixabay (laptop typing)",
+    "Coverr-Free-Footage / Pixabay (smartphone)",
+    "WizArto / Pixabay (call centre headset)",
+    "N4DRR / Pixabay (telecommunications tower)",
+    "D-GM / Pixabay (mobile tower)",
+    "KM007_ / Pixabay (phone on a bus)",
+    "u_9cdufm6xxs / Pixabay (laptop at home)",
+    "SYG_Anime / Pixabay (women on phones)",
+    "mephala1980 / Pixabay (hands on phone)",
+    "Frank_Rietsch / Pixabay (phone at a cafe)",
+    "crew_jak / Pixabay (hands on phone)",
+    "dearkrishna / Pixabay (smartphone apps)",
+    "Music composed for AusSight with ElevenLabs",
+    "AusSight closing sting"
+  ],
+  "sources": [
+    "https://www.nationaltribune.com.au/new-obligations-for-industry-under-scams-prevention-framework",
+    "https://www.abc.net.au/news/2026-12-21/consumer-groups-blindsided-government-scam-obligation-delay/107523528",
+    "https://www.itnews.com.au/news/gov-delays-scam-prevention-framework-by-three-months-631224",
+    "https://financialrights.org.au/bankruptcy/consumer-advocates-welcome-scam-codes-but-warn-further-delays-are-indefensible-amid-mass-data-breaches/",
+    "https://www.accc.gov.au/media-release/continued-action-critical-to-combat-fraud-as-annual-scam-losses-exceed-2-billion",
+    "https://consumeraction.org.au/unacceptable-harms-scam-laws-delay-will-see-aussies-robbed-of-billions/",
+    "https://ministers.treasury.gov.au/ministers/daniel-mulino-2025/media-releases/albanese-government-steps-industry-protections-stop",
+    "https://www.abc.net.au/news/2026-12-22/national-cabinet-cyber-attacks-artificial-intelligence/107524604"
+  ],
+  "warnings": [
+    "The Treasury release was read via its republication on The National Tribune (21 Dec, 9:21am AEDT); the ministers.treasury.gov.au page for it could not be opened from this run. The dates (31 March 2027 to 1 July 2027) match iTnews and the ABC.",
+    "$2.18bn is the ACCC/National Anti-Scam Centre figure for reported scam losses in 2025 (published 30 March 2026); the ABC rounds it to 'more than $2 billion'.",
+    "The Opposition's line is paraphrased from Shadow Assistant Treasurer Kevin Hogan as quoted by the ABC; the telco line paraphrases Australian Telecommunications Association CEO Luke Coleman as quoted by iTnews.",
+    "SPEAKER: no speaking clips in the video (see SPEAKERS line in notes); the government's and Consumer Action's words are on excerpt cards.",
+    "All footage is generic Pixabay stock of phones, laptops and towers, labelled 'stock footage' on screen; none shows a real bank, telco or person in the story."
+  ],
+  "notes": "Covers: out/2026-12-22-scam-rules-delayed/cover.png and cover-vertical.png (a frame of the incoming-call clip, VirtualZero / Pixabay; number $2.18bn, reported scam losses in 2025). Video 53 s, 10 beats, three evidence cards (a chain timeline and two excerpts: the Treasury release and Stephanie Tonkin of Consumer Action). This is the second delay: the law passed Parliament in February 2025 and the start was already set for 31 March 2027 before Monday's move to 1 July 2027. Refunds without formal dispute for losses under $3,000 are still being finalised (details due early 2027). SPEAKERS: searched the standing library, ParlView, DFAT, UNifeed, NASA, Internet Archive and US webcasts via footage.cjs speakers for 'Daniel Mulino', 'Stephanie Tonkin', 'Kevin Hogan' and 'scams prevention framework', plus parlview.cjs search 'Mulino' and 'scams'; Commons timed out (rate-limited) and DVIDS has no key. No on-camera clip of anyone about this decision exists in an allowed source; the government's words (Treasury release) and Consumer Action's CEO (written statement) are on excerpt cards instead. Context the bot may find useful: national cabinet meets virtually today on the cyber attack wave, with no major policy changes expected (ABC).",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-22/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-22/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-22/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-22/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-22/video-vertical-1.mp4",
+  "published_at": "2026-12-21T20:18:26.690Z"
+}

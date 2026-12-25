@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-21",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "finance-markets",
+  "political_or_sensitive": false,
+  "story": {
+    "headline": "QantasLink cancels Christmas flights as about 250 A220 pilots begin a week of work bans (20–27 Dec) over pay; Qantas says the claim is about 60% over four years, the pilots' union says about 15% then 3% a year",
+    "score": 8,
+    "why": "ABC News report posted 1:09pm AEDT Sun 20 Dec 2026, updated 4:11pm; AAP follow-up via The New Daily 5:11am AEDT Mon 21 Dec (under 2 hours before this run), with the bans running all week. Relevance 2/3 (Christmas travel on 18 A220s, about 12% of Qantas domestic flying; ASX-listed Qantas), debate 3/3 (pay claim vs holiday disruption, sides disagree on the size of the claim), measurable 2/2 (flights cancelled, pilots, aircraft, pay figures from both sides), timeliness 2/2 (new reporting today, action ongoing). Other candidates: Home Affairs cyber incident (ABC, Sat 19 Dec evening; 7/10, over 24h and the fifth cyber story in 12 days), Kmart/Officeworks third-party breach and AMP Bank cyber attack (7/10, cyber fatigue, thin figures), security veterans reject Bondi inquiry's 'no intelligence failure' finding (ABC 19 Dec; 7/10, over 24h, follows yesterday-but-one's royal commission video), Microsoft warning that AI could crack encryption (ABC 19 Dec; 7/10, weak Australian angle). Speeches check: footage.cjs speakers for Mark Dal Pra and 'qantas' found no on-camera clip from this dispute in any source, so no +1; both sides' words exist in writing (ABC), shown on excerpt cards. No recent topic overlap in logs/topics.json (last Qantas story 11 Nov)."
+  },
+  "discussion_question": "Are Christmas work bans fair leverage for pilots, or too high a price for travellers?",
+  "x": {
+    "post": "JUST IN: QantasLink cancels Christmas flights as A220 pilots begin a week of work bans. Qantas says the pay claim is ~60% over 4 years; the union says ~15%, then 3% a year.\n\nAre Christmas work bans fair leverage for pilots, or too high a price for travellers?\n\n#AusSight #ausbiz",
+    "poll_question": "Are Christmas work bans fair leverage for pilots, or too high a price for travellers?",
+    "poll_options": [
+      "Fair leverage",
+      "Too high a price",
+      "Both sides to blame"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250 https://www.thenewdaily.com.au/news/2026/12/21/qantas-flights-cancelled https://www.sbs.com.au/news/article/how-qantaslink-industrial-action-could-impact-your-domestic-christmas-travel/0znt8ocpu  Footage: Pixabay (AS_Photography, Josh_Malic, ucuzucuyorum, Life-Of-Vids, phlyingdoctor, Coverr-Free-Footage, Martin_Grabo, digitalfacelift); AusSight map"
+  },
+  "linkedin": {
+    "post": "About 250 pilots, 18 jets and the week of Christmas.\n\nQantasLink A220 pilots began work bans on Sunday that run to 27 December. The ABC reported almost 20 flights cancelled by Sunday afternoon. The A220s carry about 12% of Qantas domestic flying.\n\nQantas says the pay claim is about 60% over four years and \"simply isn't sustainable\". The pilots' union says it is seeking about 15%, then 3% a year, after more than a year of talks.\n\nAre Christmas work bans fair leverage for pilots, or too high a price for travellers?\n\nTell us what you think below.\n\n#AusSight #ausbiz",
+    "poll_question": "Are Christmas work bans fair leverage for pilots, or too high a price for travellers?",
+    "poll_options": [
+      "Fair leverage",
+      "Too high a price",
+      "Both sides to blame"
+    ],
+    "poll_duration_days": 3,
+    "footage_line": "Footage: Pixabay contributors; AusSight map"
+  },
+  "results_followup_template": "AusSight poll on the QantasLink work bans: {result_1}% said fair leverage, {result_2}% said too high a price and {result_3}% said both sides are to blame ({votes} votes).",
+  "credits": [
+    "AS_Photography / Pixabay (airport apron)",
+    "Josh_Malic / Pixabay (flight deck)",
+    "AusSight illustration (A220 route map)",
+    "Coverr-Free-Footage / Pixabay (boarding stairs; in-flight window; baggage claim)",
+    "ucuzucuyorum / Pixabay (departures board)",
+    "Life-Of-Vids / Pixabay (regional jets on a wet apron)",
+    "phlyingdoctor / Pixabay (check-in hall)",
+    "digitalfacelift / Pixabay (Qantas aircraft landing at Melbourne; also the cover still)",
+    "Martin_Grabo / Pixabay (airport terminal)",
+    "AusSight closing sting"
+  ],
+  "sources": [
+    "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+    "https://www.thenewdaily.com.au/news/2026/12/21/qantas-flights-cancelled",
+    "https://www.sbs.com.au/news/article/how-qantaslink-industrial-action-could-impact-your-domestic-christmas-travel/0znt8ocpu",
+    "https://karryon.com.au/industry-news/airline/qantaslink-industrial-action/"
+  ],
+  "warnings": [
+    "The pay claim is disputed: '60% over four years' is Qantas's characterisation; AIPA says about 15% in the first year then 3% a year. Both are attributed; neither is presented as fact.",
+    "'Almost 20 flights cancelled by mid-Sunday afternoon' is the ABC's count (20 Dec); the total will rise during the week and Qantas had not published a figure.",
+    "Quotes from Mark Dal Pra and Steve Cornell are as published by ABC News on 20 Dec 2026; not checked against a Qantas or AIPA release (neither was found online).",
+    "SPEAKER: no speaking clips in the video (see SPEAKERS line in notes); both sides' words are on excerpt cards.",
+    "Stock footage only shows generic airports and aircraft (not QantasLink or A220s, except the Qantas aircraft photo, which is a Qantas 737 at Melbourne, captioned 'Qantas aircraft'); clips are labelled 'stock footage' on screen."
+  ],
+  "notes": "Covers: out/2026-12-21-qantaslink-pilots-christmas-bans/cover.png and cover-vertical.png (Qantas aircraft landing at Melbourne, digitalfacelift / Pixabay; number 12%, the A220's share of Qantas domestic flying). Video 54 s, 11 beats, four evidence cards (grid, ledger, two excerpts), AusSight route-map illustration. The bans are work bans, not a walkout; Qantas says it won't accept partial bans and is not rostering participating pilots, which the union calls a stand-down, so the video says the 'pay fight' is grounding flights rather than blaming either side. SPEAKERS: searched the standing library, ParlView, DFAT, UNifeed, NASA, Internet Archive and US webcasts via footage.cjs speakers 'Mark Dal Pra' and 'qantas' (plus a check for Steve Cornell); no on-camera clip of either side about this dispute exists in any allowed source, and the ABC/SBS/news-channel interviews are broadcaster footage we cannot use. Wikimedia Commons was rate-limited and then unavailable for the whole run, so the genuine QantasLink A220 photos found there (CC BY / CC BY-SA, e.g. 'QantasLink, operated by National Jet Systems, (VH-X4C) Airbus A220-300 departing Melbourne Airport.jpg') could not be downloaded; a Pixabay photo of a Qantas 737 was used instead. Music: tense, composed for this video. No minister had commented at publication.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-21/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-21/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-21/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-21/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-21/video-vertical-1.mp4",
+  "published_at": "2026-12-20T20:32:08.382Z"
+}

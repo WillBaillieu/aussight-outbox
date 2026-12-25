@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-24",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "tech-ai",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "ASIC switches off its company registers and portals until 4 January, and the ATO, Treasury's foreign investment portal and business.gov.au pause services, as a precaution against a wave of attacks Tony Burke ties to the Chinese-developed AI tool ARTEX; cyber reports to ASD up 70% since July",
+    "score": 9,
+    "why": "Freshest major Australian story: ASIC announced the suspension on Wed 23 Dec (Reuters 12:23pm AEDT; ASIC service-availability page; effective 5pm AEDT 23 Dec to 9am 4 Jan), the ATO posted its 24 Dec–4 Jan list the same day, and SBS News collated the agency shutdowns at 4:48pm AEDT 23 Dec; Burke's ARTEX remarks reported by the ABC on 23 Dec. Under 24 hours old at 6:48am AEDT 24 Dec. Australian relevance 10 (every company and sole trader), debate high (precaution vs capability), measurable (1,089 vs 639 ASD reports, 12 days, 60+ organisations). New development in the ongoing cyber wave (covered 17, 18 and 22 Dec), now about government shutting its own services. Speeches: Tony Burke on camera on ARTEX at Parliament House, 17 Dec (ParlView) +1. Runner-up: Woodside's first Scarborough LNG cargo (23 Dec, ~8, no speaking footage); Coles' $360m sales windfall from Woolworths' outage (7, overlaps 18 Dec)."
+  },
+  "discussion_question": "Services off for Christmas: smart caution, or a sign we're losing?",
+  "x": {
+    "post": "JUST IN: ASIC's company registers are offline until 4 January, and the ATO and Treasury have paused services too, as a precaution against cyber attacks. Reports to ASD are up 70% since July.\n\nServices off for Christmas: smart caution, or a sign we're losing?\n\n#AusSight #AI",
+    "poll_question": "Services off for Christmas: smart caution, or a sign we're losing?",
+    "poll_options": [
+      "Smart caution",
+      "A sign we're losing",
+      "Bit of both"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.asic.gov.au/online-services/service-availability/ https://www.ato.gov.au/online-services/ato-systems-december-2026-to-january-2027 https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026  Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "linkedin": {
+    "post": "1,089 cyber incident reports to ASD from 1 July to 21 December, up from 639 a year earlier. Now federal agencies are switching services off for Christmas.\n\nASIC's registers and portals are offline from 5pm 23 December to 9am 4 January: no new companies or business names, though ASIC says it won't pursue late fees caused by the outage. The ATO, Treasury's foreign investment portal and business.gov.au have paused services too; the ATO says it has not been breached.\n\nCyber Security Minister Tony Burke calls ARTEX, an AI-driven tool developed in China, the principal vector.\n\nServices off for Christmas: smart caution, or a sign we're losing?\n\nTell us what you think below.\n\n#AusSight #Cybersecurity",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: Parliament of Australia (ParlView); Pixabay"
+  },
+  "results_followup_template": "On X, {result_pct}% of {votes} voters said {top_option} when asked whether switching federal services off over Christmas is smart caution or a sign Australia is losing the cyber fight.",
+  "credits": [
+    "OleksandrPidvalnyi / Pixabay",
+    "Coverr-Free-Footage / Pixabay",
+    "AusSight illustration",
+    "aframeinmotion / Pixabay",
+    "chuduyen215 / Pixabay",
+    "RainMeditateHub / Pixabay",
+    "Parliament of Australia",
+    "ninosouza / Pixabay",
+    "huchideng0769 / Pixabay",
+    "AusSight",
+    "Music composed for AusSight with ElevenLabs",
+    "Narration: AI voice (ElevenLabs)"
+  ],
+  "sources": [
+    "https://www.asic.gov.au/online-services/service-availability/",
+    "https://www.ato.gov.au/online-services/ato-systems-december-2026-to-january-2027",
+    "https://www.sbs.com.au/news/article/government-services-to-go-offline-over-christmas-amid-heightened-cyber-attack-risk/qvylkmb56",
+    "https://www.pm.gov.au/media/press-conference-sydney-42",
+    "https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026",
+    "https://minister.homeaffairs.gov.au/TonyBurke/Pages/press-conference-17122026.aspx",
+    "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044",
+    "https://www.yahoo.com/news/articles/australias-securities-regulator-suspend-online-012336553.html",
+    "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView/video/5224425",
+    "https://dailyaibrief.com/news/australia-artex-cyber-attacks-60-organisations-0bNBrKoU",
+    "https://www.newsbeep.com/au/1008227/"
+  ],
+  "warnings": [
+    "LinkedIn poll skipped (political/sensitive); use comments. The question invites a judgement on the government's cyber response.",
+    "'At least 60 organisations targeted' and the ARTEX history (posted to GitHub in July, pulled in October after thousands of downloads, developed in China) come from ABC News reporting of 23 Dec, read via syndicated copies; the ABC original could not be opened at run time.",
+    "The ATO says its systems have not been breached; ASIC calls its suspension precautionary. Neither agency reports an attack on itself; do not imply one in replies.",
+    "Both speaking clips are Tony Burke at his Parliament House press conference of Thu 17 Dec 2026 (ParlView), not from 23 Dec; labelled with that date on screen.",
+    "Most B-roll is generic Pixabay office and laptop stock, labelled 'stock footage' on screen."
+  ],
+  "notes": "Covers: out/2026-12-24-government-services-offline-christmas/cover.png and cover-vertical.png (frame of Tony Burke, ParlView 17 Dec 2026, credit Parliament of Australia; number 1,089 cyber reports to ASD since 1 July; headline 'Government services go dark. Caution, or losing ground?'). The ParlView clips need the footage line 'Footage: Parliament of Australia (ParlView)' on every post. The status-board explainer (beat 2) is an AusSight illustration listing five services confirmed offline by ASIC, the ATO and SBS. Abigail Bradshaw's words are on an excerpt card from the pm.gov.au transcript of 22 Dec (CC BY 4.0). SPEAKERS: Tony Burke (two clips, ParlView 5224425, 17 Dec); Abigail Bradshaw excerpt (pm.gov.au). Searched: library, ParlView, Commons, NASA, webcast, archive, DFAT, UNifeed for 'Tony Burke' and 'Abigail Bradshaw'; no video of Bradshaw or of the 22 Dec Sydney press conference with reusable rights (DVIDS key not set; Commons throttled). Music: tense, newly composed. Duration 53.6s.",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-24/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-24/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-24/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-24/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-24/video-vertical-1.mp4",
+  "published_at": "2026-12-23T20:30:40.343Z"
+}

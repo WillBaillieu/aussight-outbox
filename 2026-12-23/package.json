@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-23",
+  "slot": 1,
+  "status": "ready",
+  "requested": null,
+  "focus": "politics",
+  "political_or_sensitive": true,
+  "story": {
+    "headline": "Every federal MP and senator to get a triple zero duress alarm and a home security package, as the government backs all 12 recommendations of a fast-tracked safety review after the alleged attack on Helen Haines",
+    "score": 9,
+    "why": "Published 5:00am AEDT Wed 23 Dec 2026 by ABC News (Clare Armstrong), after SMH (Nick Newling, 22 Dec, 1:01pm UTC) and the Guardian (23 Dec). Australian relevance 3/3 (all 226 federal parliamentarians, the safety of democratic access), debate 2/3 (safety vs accessibility, undisclosed cost, MPs' frustration at the pace), measurable 1.5/2 (12 recommendations, 785 security reports Jan–Jun 2026, almost one person charged a week), timeliness 2.5/2 (+1, under 12 hours old). No speeches bonus: no on-camera clip about the package exists in any allowed source. Other candidates: Cotality housing loss-making sales (7, data story, weaker debate), Coles win over the ACCC on an outback supermarket (7), heat and cooling costs report (6). Not a recent topic in logs/topics.json."
+  },
+  "discussion_question": "Safe MPs or open MPs: can Australia still have both?",
+  "x": {
+    "post": "JUST IN: Every federal MP and senator will get a triple zero duress alarm and a home security package after the alleged attack on Helen Haines. The government backs all 12 safety review recommendations.\n\nSafe MPs or open MPs: can Australia still have both?\n\n#AusSight #auspol",
+    "poll_question": "Safe MPs or open MPs: can Australia still have both?",
+    "poll_options": [
+      "Yes, both are possible",
+      "No, some distance needed",
+      "Unsure"
+    ],
+    "poll_duration_days": 3,
+    "sources_reply": "Sources: https://www.abc.net.au/news/2026-12-23/security-overhaul-for-mps-after-helen-haines-attack/107529042 https://www.indailysa.com.au/news/just-in/2026/10/21/almost-one-arrest-a-week-for-pollie-threats-fed-police  Footage: Pixabay; DFAT (Daniel Walding)"
+  },
+  "linkedin": {
+    "post": "785 security reports about federal MPs and senators were lodged in the first half of 2026.\n\nNow every federal politician will get a GPS duress alarm linked to triple zero, plus home security upgrades and an audit of electorate offices. The government backs all 12 recommendations of a fast-tracked safety review, prompted by the alleged attack on independent MP Helen Haines in October.\n\nSpecial Minister of State Don Farrell says elected representatives must stay accessible. The cost hasn't been published, and some MPs say the changes came too slowly.\n\nSafe MPs or open MPs: can Australia still have both?\n\nTell us what you think below.\n\n#AusSight #auspol",
+    "poll_question": null,
+    "poll_options": null,
+    "poll_duration_days": null,
+    "footage_line": "Footage: Pixabay; DFAT (Daniel Walding)"
+  },
+  "results_followup_template": "On X, {result_pct}% of {votes} voters said {top_option} when asked whether Australia can have MPs who are both safe and open to voters.",
+  "credits": [
+    "Squirrel_photos / Pixabay",
+    "u_l60ths3fo3 / Pixabay",
+    "daniloriba / Pixabay",
+    "Dimitri_K / Pixabay",
+    "u_vwhnf4huq0 / Pixabay",
+    "Kmeel_com / Pixabay",
+    "Openly / Pixabay",
+    "conte_public / Pixabay",
+    "doktorkleinmusic / Pixabay",
+    "flutie8211 / Pixabay",
+    "Department of Foreign Affairs and Trade / Daniel Walding",
+    "Coverr-Free-Footage / Pixabay",
+    "DespiertaYa / Pixabay",
+    "AusSight",
+    "Music composed for AusSight with ElevenLabs",
+    "Narration: AI voice (ElevenLabs)"
+  ],
+  "sources": [
+    "https://www.abc.net.au/news/2026-12-23/security-overhaul-for-mps-after-helen-haines-attack/107529042",
+    "https://kiosknews.app/article/e8e32bed1eec1024",
+    "https://www.inkl.com/news/mobile-alarms-security-upgrades-and-de-escalation-training-life-for-mps-after-helen-haines-alleged-attack",
+    "https://www.indailysa.com.au/news/just-in/2026/10/21/almost-one-arrest-a-week-for-pollie-threats-fed-police",
+    "https://www.sbs.com.au/news/article/anthony-albanese-reacts-to-mps-calls-for-duress-alarms/f1ojbecs9"
+  ],
+  "warnings": [
+    "LinkedIn poll skipped (political/sensitive); use comments.",
+    "Sensitive story: the alleged attack on Helen Haines is before the courts (the accused is due in court in February 2027). The video and posts call it 'alleged', do not name the accused and give no details of the incident; moderate comments to avoid speculation about the accused or his state of mind.",
+    "No government media release could be found online at run time; the package details come from ABC News (23 Dec), the Sydney Morning Herald (22 Dec, read via KioskNews) and the Guardian (23 Dec, via inkl). The cost was not published.",
+    "'785 security reports in the first six months of 2026' is a single-source figure (Sydney Morning Herald). 'Almost one person a week charged' is AFP Commissioner Krissy Barrett's October 2026 remark as reported by the ABC, SMH and InDaily.",
+    "Don Farrell's quote is the opening of his statement as published by the SMH; Helen Haines' quote is from her Christmas message as published by the ABC. Neither was checked against the original document.",
+    "SPEAKER: no speaking clips in the video (see SPEAKERS line in notes); Helen Haines' and Don Farrell's words are on excerpt cards.",
+    "Most footage is generic Pixabay stock (street, flag, keys, front door, phone, security patrol, office work), labelled 'stock footage' on screen; Don Farrell's footage is muted DFAT file footage from Shanghai, Nov 2024, labelled as such."
+  ],
+  "notes": "Covers: out/2026-12-23-mp-duress-alarms/cover.png and cover-vertical.png (Parliament House, Canberra, Squirrel_photos / Pixabay; number 226, federal MPs and senators; headline 'Duress alarms for every MP. Safer, or more distant?'). Video 54 s, 11 beats, sombre tone and mood (new cello score), three evidence cards (Helen Haines' Christmas message, the package ledger, Don Farrell's statement) and a 785 number card. SPEAKERS: searched the standing library, ParlView, DFAT, UNifeed, NASA, Internet Archive and US webcasts via footage.cjs speakers for 'Helen Haines', 'Anthony Albanese' and 'Krissy Barrett', plus parlview.cjs search 'Haines' and latest (nothing since the 17–18 Dec press conferences), and checked the PM's 18 Dec Parliament House press conference transcript (pm.gov.au), which does not mention MP security; Wikimedia Commons was rate-limited all run and DVIDS has no key. No on-camera clip of anyone about this package exists in an allowed source, so Helen Haines' and Don Farrell's own words are on excerpt cards (the two count as the speakers). No genuine photo of Helen Haines could be fetched (Commons unavailable), so she is not pictured; Albanese's October 'turning point' line was left out as it is not from this week. Other package details reported (not in the video): partners and electorate offices also get alarms; communications packages for abusive contact; tighter protection of MPs' private information; more flexible travel rules on security grounds; taxpayer-funded rentals of extra private office space abolished (SMH). Ms Haines was discharged to rehabilitation in Melbourne in mid-November (ABC).",
+  "video_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-23/video-1.mp4",
+  "captions_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-23/captions-1.srt",
+  "cover_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-23/cover-1.png",
+  "cover_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-23/cover-vertical-1.png",
+  "video_vertical_url": "https://raw.githubusercontent.com/WillBaillieu/aussight-outbox/main/2026-12-23/video-vertical-1.mp4",
+  "published_at": "2026-12-22T20:27:22.517Z"
+}
